@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Squash Racket & Ball -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M80,30 C120,30 140,70 120,110 L140,170 L120,175 L100,115 C60,115 40,70 80,30 Z" />
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M140,130 C145,130 150,135 150,140 C150,145 145,150 140,150 C135,150 130,145 130,140 C130,135 135,130 140,130 Z" />
+</vector>

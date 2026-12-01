@@ -1,0 +1,1229 @@
+[
+  {
+    "id": "AF", "name": "Afghanistan", "continent": "Asia", "capital": "Kabul", "flagAssetName": "flag_af", "mapAssetName": "map_af",
+    "nationalFood": "Kabuli Pulao", "foodHint": "A savory rice dish cooked with steamed basmati rice mixed with caramelized carrots, raisins, and tender meat.",
+    "traditionalClothes": "Perahan Tunban", "clothesHint": "A classic loose-fitting tunic paired with baggy trousers, often worn with an embroidered vest.",
+    "popularSport": "Buzkashi", "sportHint": "An ancient equestrian sport where horse-mounted players compete to propel a goat carcass into a goal ring."
+  },
+  {
+    "id": "AL", "name": "Albania", "continent": "Europe", "capital": "Tirana", "flagAssetName": "flag_al", "mapAssetName": "map_al",
+    "nationalFood": "Tavë Kosi", "foodHint": "A classic baked dish made of lamb and rice baked under a thick blanket of spiced yogurt and eggs.",
+    "traditionalClothes": "Fustanella", "clothesHint": "A traditional pleated skirt-like garment worn by men during folk dances and cultural celebrations.",
+    "popularSport": "Football", "sportHint": "The nation's most celebrated team sport, producing passionate fans across the Balkan peninsula."
+  },
+  {
+    "id": "DZ", "name": "Algeria", "continent": "Africa", "capital": "Algiers", "flagAssetName": "flag_dz", "mapAssetName": "map_dz",
+    "nationalFood": "Couscous", "foodHint": "Steamed semolina wheat granules served topped with rich stewed vegetables and spiced chickpeas.",
+    "traditionalClothes": "Karakou", "clothesHint": "An elegant velvet jacket detailed with gold thread embroidery, traditionally worn with silk trousers.",
+    "popularSport": "Football", "sportHint": "The national team is nicknamed the Desert Eagles and has won multiple continental trophies."
+  },
+  {
+    "id": "AD", "name": "Andorra", "continent": "Europe", "capital": "Andorra la Vella", "flagAssetName": "flag_ad", "mapAssetName": "map_ad",
+    "nationalFood": "Escudella", "foodHint": "A hearty winter stew packed with pasta shells, sausages, pork meatballs, and root vegetables.",
+    "traditionalClothes": "Andorran Folk Costume", "clothesHint": "Traditional Pyrenean mountain attire featuring dark wool waistcoats, white shirts, and sash belts.",
+    "popularSport": "Skiing", "sportHint": "The high Pyrenean mountain terrain makes alpine snow sports the premier national pastime."
+  },
+  {
+    "id": "AO", "name": "Angola", "continent": "Africa", "capital": "Luanda", "flagAssetName": "flag_ao", "mapAssetName": "map_ao",
+    "nationalFood": "Muamba de Galinha", "foodHint": "A aromatic stew cooked with chicken, palm oil, okra, garlic, and hot chili peppers.",
+    "traditionalClothes": "Samakaka", "clothesHint": "Vibrant cotton fabrics woven with bold red, yellow, and black geometric cultural patterns.",
+    "popularSport": "Basketball", "sportHint": "The men's national team is the undisputed powerhouse of the African basketball continent."
+  },
+  {
+    "id": "AG", "name": "Antigua and Barbuda", "continent": "North America", "capital": "St. John's", "flagAssetName": "flag_ag", "mapAssetName": "map_ag",
+    "nationalFood": "Fungee and Pepperpot", "foodHint": "Cornmeal dumplings served alongside a thick, flavorful vegetable and salted meat stew.",
+    "traditionalClothes": "Madras Dress", "clothesHint": "Colorful plaid cotton outfits designed with vibrant red, yellow, and blue Caribbean patterns.",
+    "popularSport": "Cricket", "sportHint": "Produces world-famous fast bowlers who represented the West Indies international cricket team."
+  },
+  {
+    "id": "AR", "name": "Argentina", "continent": "South America", "capital": "Buenos Aires", "flagAssetName": "flag_ar", "mapAssetName": "map_ar",
+    "nationalFood": "Asado", "foodHint": "A celebrated social barbecue featuring premium cuts of beef flame-grilled over open wood fires.",
+    "traditionalClothes": "Gaucho Attire", "clothesHint": "Pampa horseman outfit consisting of wide-legged bombacha trousers, a wide-brimmed hat, and a poncho.",
+    "popularSport": "Football", "sportHint": "A nation legendary for winning three FIFA World Cup trophies and producing iconic global football stars."
+  },
+  {
+    "id": "AM", "name": "Armenia", "continent": "Asia", "capital": "Yerevan", "flagAssetName": "flag_am", "mapAssetName": "map_am",
+    "nationalFood": "Harissa", "foodHint": "A thick, comforting porridge made of cracked wheat and shredded chicken or lamb slow-cooked together.",
+    "traditionalClothes": "Taraz", "clothesHint": "An ornate velvet robe trimmed with golden thread work, coin jewelry, and silk headscarves.",
+    "popularSport": "Chess", "sportHint": "A compulsory school subject where the nation consistently produces international Grandmasters."
+  },
+  {
+    "id": "AU", "name": "Australia", "continent": "Oceania", "capital": "Canberra", "flagAssetName": "flag_au", "mapAssetName": "map_au",
+    "nationalFood": "Meat Pie & Vegemite", "foodHint": "A flaky pastry crust filled with minced meat and gravy, alongside a savory yeast extract spread.",
+    "traditionalClothes": "Driza-Bone & Akubra", "clothesHint": "Rugged bushman outfit composed of an oilskin riding coat and a classic wide-brimmed felt hat.",
+    "popularSport": "Australian Rules Football", "sportHint": "A fast-paced oval field contact sport unique to the nation, culminating in the annual Grand Final."
+  },
+  {
+    "id": "AT", "name": "Austria", "continent": "Europe", "capital": "Vienna", "flagAssetName": "flag_at", "mapAssetName": "map_at",
+    "nationalFood": "Wiener Schnitzel", "foodHint": "A thin cutlet of veal breaded in egg and breadcrumbs, pan-fried golden and served with lemon.",
+    "traditionalClothes": "Lederhosen & Dirndl", "clothesHint": "Leather shorts with suspenders for men and a fitted bodice dress with an apron for women.",
+    "popularSport": "Alpine Skiing", "sportHint": "Dominates winter Olympics downhill and slalom events thanks to its iconic Alpine mountain resorts."
+  },
+  {
+    "id": "AZ", "name": "Azerbaijan", "continent": "Asia", "capital": "Baku", "flagAssetName": "flag_az", "mapAssetName": "map_az",
+    "nationalFood": "Plov", "foodHint": "Saffron-infused rice pilaf layered with tender lamb, dried fruits, chestnuts, and aromatic herbs.",
+    "traditionalClothes": "Chokha", "clothesHint": "A high-collared wool coat tailored with decorative cartridge slots across the chest.",
+    "popularSport": "Freestyle Wrestling", "sportHint": "The nation consistently earns top Olympic medals in combat wrestling and martial arts."
+  },
+  {
+    "id": "BS", "name": "Bahamas", "continent": "North America", "capital": "Nassau", "flagAssetName": "flag_bs", "mapAssetName": "map_bs",
+    "nationalFood": "Conch Salad", "foodHint": "Diced raw sea snail marinating in fresh lime juice, bell peppers, tomatoes, and spicy habanero.",
+    "traditionalClothes": "Junkanoo Costume", "clothesHint": "Extravagant, colorful costumes crafted from crepe paper and cardboard for vibrant street parades.",
+    "popularSport": "Track and Field", "sportHint": "Produces world-record sprinters and relay runners on the global Olympic athletics stage."
+  },
+  {
+    "id": "BH", "name": "Bahrain", "continent": "Asia", "capital": "Manama", "flagAssetName": "flag_bh", "mapAssetName": "map_bh",
+    "nationalFood": "Machboos", "foodHint": "A spiced rice dish cooked with meat or fish, flavored with dried lime, cardamom, and baharat.",
+    "traditionalClothes": "Thobe & Ghutra", "clothesHint": "An ankle-length white tunic paired with a headscarf held in place by a black agal cord.",
+    "popularSport": "Formula 1 Racing", "sportHint": "Host of the famous night Grand Prix race at the Sakhir desert motor racing circuit."
+  },
+  {
+    "id": "BD", "name": "Bangladesh", "continent": "Asia", "capital": "Dhaka", "flagAssetName": "flag_bd", "mapAssetName": "map_bd",
+    "nationalFood": "Kachi Biryani & Ilish Curry", "foodHint": "Fragrant rice layered with marinated mutton, alongside silver hilsa fish cooked in mustard gravy.",
+    "traditionalClothes": "Panjabi & Saree", "clothesHint": "Intricately woven jamdani silk sarees for women and embroidered cotton panjabi tunics for men.",
+    "popularSport": "Cricket", "sportHint": "The Tigers national team commands massive stadiums filled with green and red clad supporters."
+  },
+  {
+    "id": "BB", "name": "Barbados", "continent": "North America", "capital": "Bridgetown", "flagAssetName": "flag_bb", "mapAssetName": "map_bb",
+    "nationalFood": "Cou-Cou and Flying Fish", "foodHint": "Cornmeal and okra paste served alongside steamed flying fish in a rich, savory tomato broth.",
+    "traditionalClothes": "Bajan Crop Over Costume", "clothesHint": "Feathered crop festival attire decorated with gemstones, celebrating the end of sugar cane harvest.",
+    "popularSport": "Cricket", "sportHint": "Home to historic Kensington Oval stadium and legends of world international cricket history."
+  },
+  {
+    "id": "BY", "name": "Belarus", "continent": "Europe", "capital": "Minsk", "flagAssetName": "flag_by", "mapAssetName": "map_by",
+    "nationalFood": "Draniki", "foodHint": "Crispy shallow-fried grated potato pancakes served hot with a dollop of sour cream.",
+    "traditionalClothes": "Vyshyvanka", "clothesHint": "White linen tunics adorned with intricate geometric red embroidery along cuffs and collars.",
+    "popularSport": "Ice Hockey", "sportHint": "Puck and ice skating sports enjoy tremendous national fanfare and presidential support."
+  },
+  {
+    "id": "BE", "name": "Belgium", "continent": "Europe", "capital": "Brussels", "flagAssetName": "flag_be", "mapAssetName": "map_be",
+    "nationalFood": "Moules-Frites & Waffles", "foodHint": "Steamed blue mussels in white wine served with crispy double-fried potato fries.",
+    "traditionalClothes": "Gilles Costume", "clothesHint": "Linen suits stuffed with straw and adorned with ostrich feather hats during Binche Carnival.",
+    "popularSport": "Cycling", "sportHint": "Famed for grueling cobble classics like the Tour of Flanders and world champion riders."
+  },
+  {
+    "id": "BZ", "name": "Belize", "continent": "North America", "capital": "Belmopan", "flagAssetName": "flag_bz", "mapAssetName": "map_bz",
+    "nationalFood": "Boil Up", "foodHint": "A feast of boiled eggs, fish, plantains, cassava, and sweet potatoes in tomato pepper sauce.",
+    "traditionalClothes": "Mestizo & Garifuna Attire", "clothesHint": "Vibrant yellow, black, and red striped dresses alongside embroidered peasant blouses.",
+    "popularSport": "Football", "sportHint": "Popular spectator sport played fervently across coastal towns and barrier reef islands."
+  },
+  {
+    "id": "BJ", "name": "Benin", "continent": "Africa", "capital": "Porto-Novo", "flagAssetName": "flag_bj", "mapAssetName": "map_bj",
+    "nationalFood": "Kuli-Kuli & Igname Pilée", "foodHint": "Pounded yam dough served alongside crunchy fried peanut snacks and rich palm oil soup.",
+    "traditionalClothes": "Bomba", "clothesHint": "A flowing embroidered grand boubou robe worn over matching trousers and a head wrap.",
+    "popularSport": "Football", "sportHint": "Local stadiums swell with fans supporting the national team nicknamed the Squirrels."
+  },
+  {
+    "id": "BT", "name": "Bhutan", "continent": "Asia", "capital": "Thimphu", "flagAssetName": "flag_bt", "mapAssetName": "map_bt",
+    "nationalFood": "Ema Datshi", "foodHint": "A fiery stew made of hot green chili peppers cooked with melted local yak cheese.",
+    "traditionalClothes": "Gho & Kira", "clothesHint": "Knee-length robe tied at the waist for men and an ankle-length woven dress for women.",
+    "popularSport": "Archery", "sportHint": "The official national sport where traditional bamboo bows are used amidst singing celebrations."
+  },
+  {
+    "id": "BO", "name": "Bolivia", "continent": "South America", "capital": "Sucre", "flagAssetName": "flag_bo", "mapAssetName": "map_bo",
+    "nationalFood": "Salteña", "foodHint": "A savory baked pastry filled with juicy braised beef, chicken, potatoes, olives, and egg.",
+    "traditionalClothes": "Pollera & Bowler Hat", "clothesHint": "Layered colorful pleated skirts paired with a classic felt bowler hat worn by Cholita women.",
+    "popularSport": "Football", "sportHint": "Famous for playing home matches at extreme high altitudes in the Andes mountains."
+  },
+  {
+    "id": "BA", "name": "Bosnia and Herzegovina", "continent": "Europe", "capital": "Sarajevo", "flagAssetName": "flag_ba", "mapAssetName": "map_ba",
+    "nationalFood": "Ćevapi", "foodHint": "Small grilled minced meat sausages stuffed inside warm flatbread with chopped onions.",
+    "traditionalClothes": "Nošnja", "clothesHint": "Embroidered linen shirts paired with velvet vests, coins jewelry, and woven wool aprons.",
+    "popularSport": "Football", "sportHint": "The national team qualified for its first major global football tournament in 2014."
+  },
+  {
+    "id": "BW", "name": "Botswana", "continent": "Africa", "capital": "Gaborone", "flagAssetName": "flag_bw", "mapAssetName": "map_bw",
+    "nationalFood": "Seswaa", "foodHint": "Slow-cooked shredded beef or goat meat pounded with salt and served over maize porridge.",
+    "traditionalClothes": "German Print (Leteisi)", "clothesHint": "Blue and white patterned indigo cloth tailored into elegant flared dresses with headwraps.",
+    "popularSport": "Track and Field", "sportHint": "Known for world champion sprinters who have won Olympic medals in 400m events."
+  },
+  {
+    "id": "BR", "name": "Brazil", "continent": "South America", "capital": "Brasília", "flagAssetName": "flag_br", "mapAssetName": "map_br",
+    "nationalFood": "Feijoada", "foodHint": "Hearty black bean stew slow-cooked with cuts of pork, served with orange slices and rice.",
+    "traditionalClothes": "Baiana Dress", "clothesHint": "Flowing white cotton skirts, lace blouses, and colorful beaded necklaces from Bahia.",
+    "popularSport": "Football", "sportHint": "The most successful nation in World Cup history with five international championship trophies."
+  },
+  {
+    "id": "BN", "name": "Brunei", "continent": "Asia", "capital": "Bandar Seri Begawan", "flagAssetName": "flag_bn", "mapAssetName": "map_bn",
+    "nationalFood": "Ambuyat", "foodHint": "A starchy sago palm dish eaten by wrapping it around wooden prongs and dipping in sour sauce.",
+    "traditionalClothes": "Baju Kurung & Songkok", "clothesHint": "A silk knee-length tunic over a long skirt, paired with a black velvet cap for men.",
+    "popularSport": "Pencak Silat", "sportHint": "A traditional Southeast Asian martial art involving strikes, grappling, and joint locks."
+  },
+  {
+    "id": "BG", "name": "Bulgaria", "continent": "Europe", "capital": "Sofia", "flagAssetName": "flag_bg", "mapAssetName": "map_bg",
+    "nationalFood": "Banitsa", "foodHint": "Flaky filo pastry layered with whisked eggs and crumbled white sirene cheese.",
+    "traditionalClothes": "Sukman & Sayak", "clothesHint": "Dark wool tunic dress heavily embroidered with vibrant floral patterns around hems.",
+    "popularSport": "Weightlifting", "sportHint": "A historical superpower in Olympic weightlifting, setting dozens of world records."
+  },
+  {
+    "id": "BF", "name": "Burkina Faso", "continent": "Africa", "capital": "Ouagadougou", "flagAssetName": "flag_bf", "mapAssetName": "map_bf",
+    "nationalFood": "Riz Gras", "foodHint": "Rich one-pot rice dish cooked in tomato paste broth with vegetables and grilled meat.",
+    "traditionalClothes": "Faso Dan Fani", "clothesHint": "Handwoven cotton cloth with woven striped patterns symbolizing national pride.",
+    "popularSport": "Football", "sportHint": "The Stallions national team reached the finals of the Africa Cup of Nations in 2013."
+  },
+  {
+    "id": "BI", "name": "Burundi", "continent": "Africa", "capital": "Gitega", "flagAssetName": "flag_bi", "mapAssetName": "map_bi",
+    "nationalFood": "Boko Boko Harees", "foodHint": "Bulgur wheat simmered with chicken, turmeric, and clarified butter into a smooth mash.",
+    "traditionalClothes": "Imvutano", "clothesHint": "Lightweight fabric draped gracefully over one shoulder and worn over a long underskirt.",
+    "popularSport": "Intore Drumming & Athletics", "sportHint": "Renowned globally for sacred royal drum performances and long-distance runners."
+  },
+  {
+    "id": "KH", "name": "Cambodia", "continent": "Asia", "capital": "Phnom Penh", "flagAssetName": "flag_kh", "mapAssetName": "map_kh",
+    "nationalFood": "Fish Amok", "foodHint": "Fresh river fish steamed in coconut milk curry paste inside wrapped banana leaves.",
+    "traditionalClothes": "Sampot", "clothesHint": "A rectangular cloth draped around the lower body and pleated into a pant-like wrap.",
+    "popularSport": "Kun Khmer", "sportHint": "Ancient kickboxing martial art using elbow strikes, knees, and kicks."
+  },
+  {
+    "id": "CM", "name": "Cameroon", "continent": "Africa", "capital": "Yaoundé", "flagAssetName": "flag_cm", "mapAssetName": "map_cm",
+    "nationalFood": "Ndolé", "foodHint": "Stew made from bitter leaves, cooked groundnuts, crayfish, and tender beef pieces.",
+    "traditionalClothes": "Toghu", "clothesHint": "Royal black velvet tunic heavily embroidered with intricate colorful thread patterns.",
+    "popularSport": "Football", "sportHint": "The Indomitable Lions team has won five African continental championships."
+  },
+  {
+    "id": "CA", "name": "Canada", "continent": "North America", "capital": "Ottawa", "flagAssetName": "flag_ca", "mapAssetName": "map_ca",
+    "nationalFood": "Poutine", "foodHint": "Golden crispy french fries smothered in fresh squeaky cheese curds and warm brown gravy.",
+    "traditionalClothes": "RCMP Red Serge", "clothesHint": "Iconic red wool jacket paired with dark trousers, boots, and a wide-brimmed campaign hat.",
+    "popularSport": "Ice Hockey", "sportHint": "The official national winter sport with intense rivalry for Stanley Cup championships."
+  },
+  {
+    "id": "CV", "name": "Cape Verde", "continent": "Africa", "capital": "Praia", "flagAssetName": "flag_cv", "mapAssetName": "map_cv",
+    "nationalFood": "Cachupa", "foodHint": "Slow-cooked stew of hominy corn, beans, cassava, sweet potatoes, and fish or sausage.",
+    "traditionalClothes": "Pano de Terra", "clothesHint": "Handwoven black and white geometric cotton cloth tied around women's waists.",
+    "popularSport": "Windsurfing & Football", "sportHint": "Island nation known for ideal Atlantic trade winds attracting top ocean surfers."
+  },
+  {
+    "id": "CF", "name": "Central African Republic", "continent": "Africa", "capital": "Bangui", "flagAssetName": "flag_cf", "mapAssetName": "map_cf",
+    "nationalFood": "Kanda", "foodHint": "Spiced meatballs made with ground pumpkin seeds and beef served in hot chili sauce.",
+    "traditionalClothes": "Boubou", "clothesHint": "Loose flowing colorful embroidered robe paired with matching trousers or head wraps.",
+    "popularSport": "Basketball", "sportHint": "Has won two FIBA Africa Championships and commands huge youth sports engagement."
+  },
+  {
+    "id": "TD", "name": "Chad", "continent": "Africa", "capital": "N'Djamena", "flagAssetName": "flag_td", "mapAssetName": "map_td",
+    "nationalFood": "Daraba", "foodHint": "A thick okra dish cooked with peanut butter, tomatoes, dried fish, and leafy greens.",
+    "traditionalClothes": "Boubou & Tagelmust", "clothesHint": "Long flowing robes paired with a traditional indigo headwrap veil worn across desert regions.",
+    "popularSport": "Football", "sportHint": "The national team is nicknamed the Sao, named after an ancient regional civilization."
+  },
+  {
+    "id": "CL", "name": "Chile", "continent": "South America", "capital": "Santiago", "flagAssetName": "flag_cl", "mapAssetName": "map_cl",
+    "nationalFood": "Empanada de Pino", "foodHint": "Baked turnover stuffed with seasoned ground beef, onions, raisins, black olives, and hard-boiled egg.",
+    "traditionalClothes": "Huasco Chamanto", "clothesHint": "Reversible woven silk and wool poncho worn by traditional South American horsemen.",
+    "popularSport": "Rodeo & Football", "sportHint": "Features a unique national rodeo sport where horsemen work in pairs to pin a steer."
+  },
+  {
+    "id": "CN", "name": "China", "continent": "Asia", "capital": "Beijing", "flagAssetName": "flag_cn", "mapAssetName": "map_cn",
+    "nationalFood": "Peking Duck & Dumplings", "foodHint": "Crispy roasted duck served with thin pancakes, scallions, and sweet bean sauce.",
+    "traditionalClothes": "Hanfu & Cheongsam (Qipao)", "clothesHint": "Form-fitting silk dress with a high collar and side slits, alongside ancient flowing robes.",
+    "popularSport": "Table Tennis", "sportHint": "The undisputed global superpower dominating Olympic ping pong gold medals."
+  },
+  {
+    "id": "CO", "name": "Colombia", "continent": "South America", "capital": "Bogotá", "flagAssetName": "flag_co", "mapAssetName": "map_co",
+    "nationalFood": "Bandeja Paisa", "foodHint": "Generous platter featuring beans, rice, fried egg, plantain, chorizo, and avocado.",
+    "traditionalClothes": "Ruana & Sombrero Vueltiao", "clothesHint": "Woven wool sleeveless poncho paired with a black-and-white turned cane hat.",
+    "popularSport": "Tejo", "sportHint": "An explosive native throwing sport where metal discs hit gunpowder targets."
+  },
+  {
+    "id": "KM", "name": "Comoros", "continent": "Africa", "capital": "Moroni", "flagAssetName": "flag_km", "mapAssetName": "map_km",
+    "nationalFood": "Langouste à la Vanille", "foodHint": "Fresh lobster cooked in a rich, aromatic local vanilla bean sauce.",
+    "traditionalClothes": "Kandu & Lesso", "clothesHint": "Embroidered white gown for men and colorful printed cotton body wraps for women.",
+    "popularSport": "Football", "sportHint": "The Coelacanths team made a historic debut run in the 2021 Africa Cup of Nations."
+  },
+  {
+    "id": "CG", "name": "Congo, Republic of the", "continent": "Africa", "capital": "Brazzaville", "flagAssetName": "flag_cg", "mapAssetName": "map_cg",
+    "nationalFood": "Moambe Chicken", "foodHint": "Chicken cooked in a thick sauce made from the pericarp of oil palm nuts.",
+    "traditionalClothes": "La Sape Suits", "clothesHint": "Extravagant high-fashion tailored colorful suits worn by the Society of Ambianceurs.",
+    "popularSport": "Football", "sportHint": "Won the Africa Cup of Nations championship in 1972."
+  },
+  {
+    "id": "CD", "name": "Congo, Democratic Republic of the", "continent": "Africa", "capital": "Kinshasa", "flagAssetName": "flag_cd", "mapAssetName": "map_cd",
+    "nationalFood": "Poulet à la Moambé", "foodHint": "Savory chicken stew prepared with palm butter sauce, cassava leaves, and spices.",
+    "traditionalClothes": "Liputa", "clothesHint": "Vibrant wax-printed cotton wraps worn with matching headscarves and blouses.",
+    "popularSport": "Football", "sportHint": "Two-time African champions and the first sub-Saharan nation to reach the World Cup in 1974."
+  },
+  {
+    "id": "CR", "name": "Costa Rica", "continent": "North America", "capital": "San José", "flagAssetName": "flag_cr", "mapAssetName": "map_cr",
+    "nationalFood": "Gallo Pinto", "foodHint": "Stir-fried rice and black beans seasoned with cilantro, onions, and Lizano sauce.",
+    "traditionalClothes": "Traje Típico", "clothesHint": "Bright multi-layered ruffled skirts for women and white shirts with red sashes for men.",
+    "popularSport": "Football", "sportHint": "Famous for reaching the World Cup quarterfinals in 2014 as historic underdogs."
+  },
+  {
+    "id": "HR", "name": "Croatia", "continent": "Europe", "capital": "Zagreb", "flagAssetName": "flag_hr", "mapAssetName": "map_hr",
+    "nationalFood": "Crni Rižot", "foodHint": "A rich black risotto colored and flavored with squid or cuttlefish ink.",
+    "traditionalClothes": "Narodna Nošnja", "clothesHint": "White linen garments heavily detailed with red geometric lace and silver coins.",
+    "popularSport": "Football", "sportHint": "Famous for iconic red-and-white checkered jerseys and reaching the 2018 World Cup final."
+  },
+  {
+    "id": "CU", "name": "Cuba", "continent": "North America", "capital": "Havana", "flagAssetName": "flag_cu", "mapAssetName": "map_cu",
+    "nationalFood": "Ropa Vieja", "foodHint": "Shredded flank steak slow-cooked in tomato sauce with peppers, onions, and garlic.",
+    "traditionalClothes": "Guayabera", "clothesHint": "A lightweight linen button-down shirt designed with vertical pleats and four front pockets.",
+    "popularSport": "Baseball", "sportHint": "The national pastime where the country has won 3 Olympic gold medals."
+  },
+  {
+    "id": "CY", "name": "Cyprus", "continent": "Europe", "capital": "Nicosia", "flagAssetName": "flag_cy", "mapAssetName": "map_cy",
+    "nationalFood": "Grilled Halloumi", "foodHint": "Semi-hard brined cheese made from goat and sheep milk, grilled until golden brown.",
+    "traditionalClothes": "Vraka", "clothesHint": "Pleated baggy black cotton trousers worn with an embroidered waistcoat.",
+    "popularSport": "Football & Sailing", "sportHint": "Produces top Olympic laser class sailors competing across Mediterranean waters."
+  },
+  {
+    "id": "CZ", "name": "Czech Republic", "continent": "Europe", "capital": "Prague", "flagAssetName": "flag_cz", "mapAssetName": "map_cz",
+    "nationalFood": "Vepřo Knedlo Zelo",
+    "foodHint": "Roasted pork served with bread dumplings and braised sauerkraut.",
+    "traditionalClothes": "Kroje",
+    "clothesHint": "Detailed folk attire featuring puffy sleeves, lace collars, and floral head wreaths.",
+    "popularSport": "Ice Hockey",
+    "sportHint": "Won Olympic gold in 1998 and multiple IIHF World Championship titles."
+  },
+  {
+    "id": "DK", "name": "Denmark", "continent": "Europe", "capital": "Copenhagen", "flagAssetName": "flag_dk", "mapAssetName": "map_dk",
+    "nationalFood": "Smørrebrød", "foodHint": "Open-faced rye bread sandwich topped with pickled herring, cold cuts, or pate.",
+    "traditionalClothes": "Folkedragt", "clothesHint": "Woolen waistcoats, knee breeches, and silver-buttoned jackets from Nordic heritage.",
+    "popularSport": "Handball & Football", "sportHint": "The men's national handball team has won multiple Olympic and World titles."
+  },
+  {
+    "id": "DJ", "name": "Djibouti", "continent": "Africa", "capital": "Djibouti", "flagAssetName": "flag_dj", "mapAssetName": "map_dj",
+    "nationalFood": "Skoudehkaris", "foodHint": "Spiced rice stew cooked with lamb meat, cardamom, cinnamon, and tomatoes.",
+    "traditionalClothes": "Macawiis & Dirac", "clothesHint": "Sarong-like lower garment for men and lightweight flowing dresses for women.",
+    "popularSport": "Athletics & Football", "sportHint": "Earned an Olympic bronze medal in marathon running in 1988."
+  },
+  {
+    "id": "DM", "name": "Dominica", "continent": "North America", "capital": "Roseau", "flagAssetName": "flag_dm", "mapAssetName": "map_dm",
+    "nationalFood": "Callaloo Soup", "foodHint": "Creamy green soup made from dasheen leaves, coconut milk, yams, and crab meat.",
+    "traditionalClothes": "Wob Dwiyet", "clothesHint": "A grand multi-layered Creole dress featuring bright madras patterns and foulard scarves.",
+    "popularSport": "Cricket", "sportHint": "Windward Islands cricket matches draw energetic crowds in this nature island nation."
+  },
+  {
+    "id": "DO", "name": "Dominican Republic", "continent": "North America", "capital": "Santo Domingo", "flagAssetName": "flag_do", "mapAssetName": "map_do",
+    "nationalFood": "La Bandera", "foodHint": "Traditional meal of white rice, red kidney beans, and stewed meat with fried plantains.",
+    "traditionalClothes": "Traje Campesino", "clothesHint": "Bright white cotton dresses adorned with red and blue ribbons matching the flag colors.",
+    "popularSport": "Baseball", "sportHint": "Produces more Major League Baseball players than any foreign country in the world."
+  },
+  {
+    "id": "EC", "name": "Ecuador", "continent": "South America", "capital": "Quito", "flagAssetName": "flag_ec", "mapAssetName": "map_ec",
+    "nationalFood": "Encebollado", "foodHint": "A rich albacore tuna fish soup served with cassava root and pickled red onions.",
+    "traditionalClothes": "Otavaleño Attire", "clothesHint": "White trousers, blue ponchos, and long braided hair for men, with embroidered blouses for women.",
+    "popularSport": "Football", "sportHint": "The national team has qualified for multiple FIFA World Cup tournaments."
+  },
+  {
+    "id": "EG", "name": "Egypt", "continent": "Africa", "capital": "Cairo", "flagAssetName": "flag_eg", "mapAssetName": "map_eg",
+    "nationalFood": "Koshary", "foodHint": "National dish mixing rice, macaroni, lentils, spicy tomato sauce, and crispy fried onions.",
+    "traditionalClothes": "Galabeya", "clothesHint": "Traditional loose-fitting ankle-length robe worn across the Nile River valley.",
+    "popularSport": "Football & Squash", "sportHint": "Dominant in international squash championships and continental African football."
+  },
+  {
+    "id": "SV", "name": "El Salvador", "continent": "North America", "capital": "San Salvador", "flagAssetName": "flag_sv", "mapAssetName": "map_sv",
+    "nationalFood": "Pupusa", "foodHint": "Thick corn tortillas stuffed with savory cheese, refried beans, or pork rinds.",
+    "traditionalClothes": "Cuzcatlán Costume", "clothesHint": "Colorful cotton dresses featuring vibrant floral embroidery and woven sashes.",
+    "popularSport": "Football", "sportHint": "A passionate football culture with historic appearances on the world stage."
+  },
+  {
+    "id": "GB-ENG", "name": "England", "continent": "Europe", "capital": "London", "flagAssetName": "flag_gb_eng", "mapAssetName": "map_gb_eng",
+    "nationalFood": "Fish and Chips", "foodHint": "Crispy battered cod or haddock served alongside golden deep-fried potato chips.",
+    "traditionalClothes": "Morris Dancer Attire", "clothesHint": "White trousers decorated with ribbons and bell pads worn during traditional folk dances.",
+    "popularSport": "Football & Cricket", "sportHint": "The birthplace of modern association football and test cricket."
+  },
+  {
+    "id": "GQ", "name": "Equatorial Guinea", "continent": "Africa", "capital": "Malabo", "flagAssetName": "flag_gq", "mapAssetName": "map_gq",
+    "nationalFood": "Pepa Soup", "foodHint": "Peanut-based soup cooked with plantains, fish, or meat and hot chili peppers.",
+    "traditionalClothes": "Ndowe Attire", "clothesHint": "Traditional coastal garments made from lightweight cotton and colorful wraps.",
+    "popularSport": "Football", "sportHint": "Successfully hosted and competed in prominent African Cup of Nations tournaments."
+  },
+  {
+    "id": "ER", "name": "Eritrea", "continent": "Africa", "capital": "Asmara", "flagAssetName": "flag_er", "mapAssetName": "map_er",
+    "nationalFood": "Zigni & Injera", "foodHint": "Spiced beef or lamb stew served over spongy fermented sourdough flatbread.",
+    "traditionalClothes": "Zuria", "clothesHint": "An elegant ankle-length white dress worn by women, often paired with a sheer net shawl.",
+    "popularSport": "Cycling", "sportHint": "A premier cycling powerhouse in Africa, producing world-class Tour de France riders."
+  },
+  {
+    "id": "EE", "name": "Estonia", "continent": "Europe", "capital": "Tallinn", "flagAssetName": "flag_ee", "mapAssetName": "map_ee",
+    "nationalFood": "Mulgipuder", "foodHint": "Porridge made from barley groats, potatoes, and smoked pork belly.",
+    "traditionalClothes": "Rahvariided", "clothesHint": "Striped wool skirts, linen embroidered shirts, and traditional silver brooch jewelry.",
+    "popularSport": "Basketball & Track", "sportHint": "Strong Nordic sporting tradition with notable Olympic success in discus throwing and basketball."
+  },
+  {
+    "id": "SZ", "name": "Eswatini", "continent": "Africa", "capital": "Mbabane", "flagAssetName": "flag_sz", "mapAssetName": "map_sz",
+    "nationalFood": "Sishwala", "foodHint": "Thick maize porridge served alongside meat stews or wild greens.",
+    "traditionalClothes": "Emahiya", "clothesHint": "Brightly colored cloth wraps worn across the body during royal cultural ceremonies.",
+    "popularSport": "Football", "sportHint": "The national team is known as Sihlangu Semnikati (The King's Shield)."
+  },
+  {
+    "id": "ET", "name": "Ethiopia", "continent": "Africa", "capital": "Addis Ababa", "flagAssetName": "flag_et", "mapAssetName": "map_et",
+    "nationalFood": "Doro Wat & Injera", "foodHint": "Spiced chicken stew simmered in berbere spice and butter, served over teff flatbread.",
+    "traditionalClothes": "Habesha Kemis", "clothesHint": "Cotton ankle-length dresses adorned with intricate woven borders called tibeb.",
+    "popularSport": "Long-Distance Running", "sportHint": "Home to legendary Olympic distance running champions who dominate world marathons."
+  },
+  {
+    "id": "FJ", "name": "Fiji", "continent": "Oceania", "capital": "Suva", "flagAssetName": "flag_fj", "mapAssetName": "map_fj",
+    "nationalFood": "Kokoda", "foodHint": "Raw Mahi-Mahi fish marinated in fresh citrus juice and creamy coconut milk with chilies.",
+    "traditionalClothes": "Sulu", "clothesHint": "A traditional wrap-around skirt worn by both men and women across the islands.",
+    "popularSport": "Rugby Sevens", "sportHint": "Olympic gold medalists and global giants in Rugby Sevens competition."
+  },
+  {
+    "id": "FI", "name": "Finland", "continent": "Europe", "capital": "Helsinki", "flagAssetName": "flag_fi", "mapAssetName": "map_fi",
+    "nationalFood": "Karjalanpiirakka", "foodHint": "Rye crust pastries filled with creamy rice porridge and topped with egg butter.",
+    "traditionalClothes": "Kansallispuku", "clothesHint": "Regional folk costumes featuring striped linen skirts, embroidered vests, and bonnets.",
+    "popularSport": "Ice Hockey & Formula 1", "sportHint": "Famous for world-class ice hockey teams and legendary Formula 1 racing drivers."
+  },
+  {
+    "id": "FR", "name": "France", "continent": "Europe", "capital": "Paris", "flagAssetName": "flag_fr", "mapAssetName": "map_fr",
+    "nationalFood": "Baguette & Coq au Vin", "foodHint": "Crusty golden bread and braised chicken cooked in wine with mushrooms and garlic.",
+    "traditionalClothes": "Beret & Breton Shirt", "clothesHint": "Felt beret paired with classic navy-and-white striped marinière shirt.",
+    "popularSport": "Football & Cycling", "sportHint": "Host of the prestigious Tour de France and two-time FIFA World Cup champions."
+  },
+  {
+    "id": "GA", "name": "Gabon", "continent": "Africa", "capital": "Libreville", "flagAssetName": "flag_ga", "mapAssetName": "map_ga",
+    "nationalFood": "Nyembwe Chicken", "foodHint": "Chicken cooked in a rich, savory red palm nut paste sauce.",
+    "traditionalClothes": "Bongo Attire", "clothesHint": "Colorful traditional wax-print garments worn during ancestral rituals.",
+    "popularSport": "Football", "sportHint": "The national team is known as the Panthers, competing in continental cups."
+  },
+  {
+    "id": "GM", "name": "Gambia", "continent": "Africa", "capital": "Banjul", "flagAssetName": "flag_gm", "mapAssetName": "map_gm",
+    "nationalFood": "Benachin", "foodHint": "One-pot rice dish cooked with fish or meat, tomatoes, vegetables, and rich spices.",
+    "traditionalClothes": "Grand Boubou", "clothesHint": "Flowing embroidered cotton robe worn with matching trousers.",
+    "popularSport": "Football", "sportHint": "The Scorpions national team represents the smallest nation on mainland Africa."
+  },
+  {
+    "id": "GE", "name": "Georgia", "continent": "Asia", "capital": "Tbilisi", "flagAssetName": "flag_ge", "mapAssetName": "map_ge",
+    "nationalFood": "Khachapuri", "foodHint": "Boat-shaped bread baked with molten cheese, butter, and a raw egg yolk in the center.",
+    "traditionalClothes": "Chokha", "clothesHint": "Traditional Caucasian wool coat featuring decorative bullet cartridges across the chest.",
+    "popularSport": "Rugby Union & Wrestling", "sportHint": "The Lelos rugby team is renowned for formidable scrum power and physical strength."
+  },
+  {
+    "id": "DE", "name": "Germany", "continent": "Europe", "capital": "Berlin", "flagAssetName": "flag_de", "mapAssetName": "map_de",
+    "nationalFood": "Bratwurst & Sauerkraut", "foodHint": "Grilled pork sausages served with fermented finely-cut cabbage and mustard.",
+    "traditionalClothes": "Lederhosen & Dirndl", "clothesHint": "Leather knee-breeches for men and traditional bodice dresses for women in Bavaria.",
+    "popularSport": "Football", "sportHint": "Four-time FIFA World Cup champions with legendary global football heritage."
+  },
+  {
+    "id": "GH", "name": "Ghana", "continent": "Africa", "capital": "Accra", "flagAssetName": "flag_gh", "mapAssetName": "map_gh",
+    "nationalFood": "Jollof Rice & Fufu", "foodHint": "Spiced one-pot rice served alongside pounded cassava and plantain dough in soup.",
+    "traditionalClothes": "Kente Cloth", "clothesHint": "Handwoven silk and cotton fabric featuring vibrant geometric patterns worn as royal togas.",
+    "popularSport": "Football", "sportHint": "The Black Stars team is one of Africa's most successful World Cup contenders."
+  },
+  {
+    "id": "GR", "name": "Greece", "continent": "Europe", "capital": "Athens", "flagAssetName": "flag_gr", "mapAssetName": "map_gr",
+    "nationalFood": "Moussaka", "foodHint": "Baked casserole layered with spiced minced lamb, sliced eggplant, and creamy béchamel.",
+    "traditionalClothes": "Fustanella", "clothesHint": "Traditional pleated white kilt worn by presidential guards and folk dancers.",
+    "popularSport": "Football & Basketball", "sportHint": "Historic UEFA European Championship winners and Olympic basketball contenders."
+  },
+  {
+    "id": "GL", "name": "Greenland", "continent": "North America", "capital": "Nuuk", "flagAssetName": "flag_gl", "mapAssetName": "map_gl",
+    "nationalFood": "Suaasat", "foodHint": "Traditional soup made from seal, whale, reindeer, or seabird meat with onions and rice.",
+    "traditionalClothes": "Kalaallit Norsia", "clothesHint": "An elaborate beaded tunic paired with sealskin boots worn during Arctic festivals.",
+    "popularSport": "Handball", "sportHint": "The national handball team competes fiercely across European championships."
+  },
+  {
+    "id": "GD", "name": "Grenada", "continent": "North America", "capital": "St. George's", "flagAssetName": "flag_gd", "mapAssetName": "map_gd",
+    "nationalFood": "Oil Down", "foodHint": "A one-pot stew of breadfruit, salted meat, coconut milk, turmeric, and dumplings.",
+    "traditionalClothes": "Short Knee Dress", "clothesHint": "Traditional madras fabric costumes worn during Shakespeare Mas carnival celebrations.",
+    "popularSport": "Cricket & Athletics", "sportHint": "Produces world-class Olympic 400m champions and Caribbean cricket stars."
+  },
+  {
+    "id": "GT", "name": "Guatemala", "continent": "North America", "capital": "Guatemala City", "flagAssetName": "flag_gt", "mapAssetName": "map_gt",
+    "nationalFood": "Pepián", "foodHint": "Rich spiced meat stew thickened with toasted seeds, sesame, and chilies.",
+    "traditionalClothes": "Huipil", "clothesHint": "Handwoven Mayan women's blouse intricately embroidered with colorful geometric symbols.",
+    "popularSport": "Football", "sportHint": "Popular national team sport with passionate fan support across Central America."
+  },
+  {
+    "id": "GN", "name": "Guinea", "continent": "Africa", "capital": "Conakry", "flagAssetName": "flag_gn", "mapAssetName": "map_gn",
+    "nationalFood": "Poulet Yassa", "foodHint": "Marinated chicken grilled with onions, lemon juice, mustard, and peanut oil.",
+    "traditionalClothes": "Boubou", "clothesHint": "Flowing embroidered robes worn across West African cultural ceremonies.",
+    "popularSport": "Football", "sportHint": "The National Elephants team has a long-standing history in African continental play."
+  },
+  {
+    "id": "GW", "name": "Guinea-Bissau", "continent": "Africa", "capital": "Bissau", "flagAssetName": "flag_gw", "mapAssetName": "map_gw",
+    "nationalFood": "Cachupa", "foodHint": "Slow-cooked stew of corn, beans, cassava, and fish or meat.",
+    "traditionalClothes": "Pano di Pinta", "clothesHint": "Traditional handwoven striped cotton cloth worn as wrappers by women.",
+    "popularSport": "Football", "sportHint": "The national team is known as the Djurtus (Wild Dogs)."
+  },
+  {
+    "id": "GY", "name": "Guyana", "continent": "South America", "capital": "Georgetown", "flagAssetName": "flag_gy", "mapAssetName": "map_gy",
+    "nationalFood": "Pepperpot", "foodHint": "A savory, dark meat stew flavored with cassareep, hot peppers, and cinnamon.",
+    "traditionalClothes": "Mashramani Costume", "clothesHint": "Vibrant feathered festival costumes celebrating republic day anniversaries.",
+    "popularSport": "Cricket", "sportHint": "Part of the West Indies cricket legacy, producing legendary international batsmen."
+  },
+  {
+    "id": "HT", "name": "Haiti", "continent": "North America", "capital": "Port-au-Prince", "flagAssetName": "flag_ht", "mapAssetName": "map_ht",
+    "nationalFood": "Griot", "foodHint": "Marinated pork shoulder boiled in citrus juice and fried until crispy golden brown.",
+    "traditionalClothes": "Karabela Dress", "clothesHint": "Off-the-shoulder embroidered dress made from colorful striped cotton fabric.",
+    "popularSport": "Football", "sportHint": "Historic World Cup participants with passionate national sporting enthusiasm."
+  },
+  {
+    "id": "HN", "name": "Honduras", "continent": "North America", "capital": "Tegucigalpa", "flagAssetName": "flag_hn", "mapAssetName": "map_hn",
+    "nationalFood": "Plato Típico", "foodHint": "Grilled beef served with plantains, refried beans, white cheese, and cream.",
+    "traditionalClothes": "Lenca Dress", "clothesHint": "Traditional indigenous woven cotton garments featuring vibrant earthy tones.",
+    "popularSport": "Football", "sportHint": "The national team is known as La H, with fierce rivalries in CONCACAF."
+  },
+  {
+    "id": "HK", "name": "Hong Kong", "continent": "Asia", "capital": "Hong Kong", "flagAssetName": "flag_hk", "mapAssetName": "map_hk",
+    "nationalFood": "Dim Sum & Egg Tart", "foodHint": "Delicate steamed dumplings and flaky pastry crust tarts filled with sweet custard.",
+    "traditionalClothes": "Cheongsam (Qipao)", "clothesHint": "Form-fitting traditional Chinese mandarin collar dress with side slits.",
+    "popularSport": "Dragon Boat Racing & Football", "sportHint": "Famous for international harbor dragon boat races and rugby sevens."
+  },
+  {
+    "id": "HU", "name": "Hungary", "continent": "Europe", "capital": "Budapest", "flagAssetName": "flag_hu", "mapAssetName": "map_hu",
+    "nationalFood": "Goulash", "foodHint": "Hearty soup or stew of meat and vegetables seasoned with generous paprika.",
+    "traditionalClothes": "Kalocsa Embroidery", "clothesHint": "White linen garments adorned with vibrant hand-embroidered floral motifs.",
+    "popularSport": "Water Polo & Football", "sportHint": "An absolute powerhouse in Olympic water polo with numerous gold medals."
+  },
+  {
+    "id": "IS", "name": "Iceland", "continent": "Europe", "capital": "Reykjavik", "flagAssetName": "flag_is", "mapAssetName": "map_is",
+    "nationalFood": "Hákarl & Lamb Soup", "foodHint": "Cured Greenland shark meat served with hearty root vegetable and lamb soup.",
+    "traditionalClothes": "Hlutbúningur", "clothesHint": "Traditional women's festival costume featuring velvet bodices and silver belts.",
+    "popularSport": "Football & Strongman", "sportHint": "Famous for stunning Euro cup football runs and world-record strongman champions."
+  },
+  {
+    "id": "IN", "name": "India", "continent": "Asia", "capital": "New Delhi", "flagAssetName": "flag_in", "mapAssetName": "map_in",
+    "nationalFood": "Chicken Tikka Masala & Dosa", "foodHint": "Spiced curry stews served with crispy fermented rice crepes.",
+    "traditionalClothes": "Saree & Sherwani", "clothesHint": "Draped unstitched silk cloth for women and regal tailored tunic coats for men.",
+    "popularSport": "Cricket", "sportHint": "A national obsession where cricket matches command billion-person viewership."
+  },
+  {
+    "id": "ID", "name": "Indonesia", "continent": "Asia", "capital": "Jakarta", "flagAssetName": "flag_id", "mapAssetName": "map_id",
+    "nationalFood": "Nasi Goreng & Rendang", "foodHint": "Fragrant stir-fried rice accompanied by slow-cooked caramelised beef coconut curry.",
+    "traditionalClothes": "Batik", "clothesHint": "Wax-resist dyed cotton or silk garments featuring intricate traditional island motifs.",
+    "popularSport": "Badminton", "sportHint": "The nation consistently dominates global Olympic and world championship badminton titles."
+  },
+  {
+    "id": "IR", "name": "Iran", "continent": "Asia", "capital": "Tehran", "flagAssetName": "flag_ir", "mapAssetName": "map_ir",
+    "nationalFood": "Chelo Kabab", "foodHint": "Saffron-scented steamed basmati rice served with flame-grilled buttered lamb skewers.",
+    "traditionalClothes": "Chador & Ethnic Attire", "clothesHint": "Flowing head-to-toe coverings for women alongside colorful Kurdish and Persian regional vests.",
+    "popularSport": "Freestyle Wrestling & Weightlifting", "sportHint": "Traditional combat sports and weightlifting yield numerous world champion athletes."
+  },
+  {
+    "id": "IQ", "name": "Iraq", "continent": "Asia", "capital": "Baghdad", "flagAssetName": "flag_iq", "mapAssetName": "map_iq",
+    "nationalFood": "Masgouf", "foodHint": "Fresh river carp seasoned with olive oil, tamarind, and salt, slow-roasted over open flames.",
+    "traditionalClothes": "Keffiyeh & Dishdasha", "clothesHint": "Ankle-length cotton robe paired with a traditional checkered headscarf.",
+    "popularSport": "Football", "sportHint": "The national team won the historic AFC Asian Cup championship in 2007."
+  },
+  {
+    "id": "IE", "name": "Ireland", "continent": "Europe", "capital": "Dublin", "flagAssetName": "flag_ie", "mapAssetName": "map_ie",
+    "nationalFood": "Irish Stew", "foodHint": "Hearty stew made with lamb, potatoes, onions, carrots, and fresh herbs.",
+    "traditionalClothes": "Aran Sweater & Kilts", "clothesHint": "Cream-colored chunky cable-knit wool sweaters originating from the Aran Islands.",
+    "popularSport": "Gaelic Football & Hurling", "sportHint": "Fiercely contested native amateur field sports drawing massive stadium crowds."
+  },
+  {
+    "id": "IL", "name": "Israel", "continent": "Asia", "capital": "Jerusalem", "flagAssetName": "flag_il", "mapAssetName": "map_il",
+    "nationalFood": "Falafel & Hummus", "foodHint": "Crispy deep-fried chickpea balls served inside pita bread with smooth sesame tahini.",
+    "traditionalClothes": "Tembel Hat & Yemenite Attire", "clothesHint": "Iconic conical kibbutz cotton hat paired with embroidered Middle Eastern garments.",
+    "popularSport": "Football & Basketball", "sportHint": "European basketball championship powerhouses and vibrant football leagues."
+  },
+  {
+    "id": "IT", "name": "Italy", "continent": "Europe", "capital": "Rome", "flagAssetName": "flag_it", "mapAssetName": "map_it",
+    "nationalFood": "Neapolitan Pizza & Pasta", "foodHint": "Wood-fired oven pizza topped with San Marzano tomatoes, mozzarella, and fresh basil.",
+    "traditionalClothes": "Sardinian Folk Costume", "clothesHint": "Ornate wool jackets, pleated red skirts, and embroidered velvet headwear.",
+    "popularSport": "Football", "sportHint": "Four-time FIFA World Cup champions with legendary tactical football tradition."
+  },
+  {
+    "id": "CI", "name": "Ivory Coast", "continent": "Africa", "capital": "Yamoussoukro", "flagAssetName": "flag_ci", "mapAssetName": "map_ci",
+    "nationalFood": "Attiéké", "foodHint": "Fermented grated cassava pulp served alongside grilled fish and spicy tomato sauce.",
+    "traditionalClothes": "Pagne Baoulé", "clothesHint": "Handwoven colorful striped cloth tailored into elegant wraps and tunics.",
+    "popularSport": "Football", "sportHint": "Produced legendary international football icons and won multiple Africa Cup titles."
+  },
+  {
+    "id": "JM", "name": "Jamaica", "continent": "North America", "capital": "Kingston", "flagAssetName": "flag_jm", "mapAssetName": "map_jm",
+    "nationalFood": "Ackee and Saltfish", "foodHint": "Sautéed ackee fruit cooked with salted codfish, onions, tomatoes, and scotch bonnet peppers.",
+    "traditionalClothes": "Rastafarian Headwrap & Bandana", "clothesHint": "Red, gold, and green knitted caps or cotton plaid patchwork dresses.",
+    "popularSport": "Sprint Athletics & Cricket", "sportHint": "Home to the world's fastest Olympic sprinters who hold global running records."
+  },
+  {
+    "id": "JP", "name": "Japan", "continent": "Asia", "capital": "Tokyo", "flagAssetName": "flag_jp", "mapAssetName": "map_jp",
+    "nationalFood": "Sushi & Ramen", "foodHint": "Vinegared rice paired with fresh raw fish & savory noodle broth.",
+    "traditionalClothes": "Kimono", "clothesHint": "Traditional T-shaped wrapped robe tied with a wide obi sash.",
+    "popularSport": "Sumo Wrestling & Baseball", "sportHint": "Ancient ritualistic full-contact wrestling and professional baseball leagues."
+  },
+  {
+    "id": "JO", "name": "Jordan", "continent": "Asia", "capital": "Amman", "flagAssetName": "flag_jo", "mapAssetName": "map_jo",
+    "nationalFood": "Mansaf", "foodHint": "Lamb cooked in fermented dried yogurt sauce called jameed, served over rice and flatbread.",
+    "traditionalClothes": "Thobe & Shemagh", "clothesHint": "Embroidered long robe paired with a red-and-white checkered Jordanian headscarf.",
+    "popularSport": "Basketball & Football", "sportHint": "Surging national basketball success across Asian FIBA tournaments."
+  },
+  {
+    "id": "KZ", "name": "Kazakhstan", "continent": "Asia", "capital": "Astana", "flagAssetName": "flag_kz", "mapAssetName": "map_kz",
+    "nationalFood": "Beshbarmak", "foodHint": "Boiled horse or lamb meat served over wide flat pasta sheets with onion broth.",
+    "traditionalClothes": "Shapan", "clothesHint": "A luxurious quilted velvet robe embroidered with intricate golden Kazakh national ornaments.",
+    "popularSport": "Boxing & Kokpar", "sportHint": "An undisputed global superpower in amateur and professional boxing divisions."
+  },
+  {
+    "id": "KE", "name": "Kenya", "continent": "Africa", "capital": "Nairobi", "flagAssetName": "flag_ke", "mapAssetName": "map_ke",
+    "nationalFood": "Ugali & Sukuma Wiki", "foodHint": "Stiff maize meal porridge served alongside sautéed collard greens and beef.",
+    "traditionalClothes": "Maasai Shúkà", "clothesHint": "Bright red and blue checked cotton cloth draped gracefully by Maasai warriors.",
+    "popularSport": "Long-Distance Running", "sportHint": "The world's undisputed capital for Olympic marathon and middle-distance champions."
+  },
+  {
+    "id": "KI", "name": "Kiribati", "continent": "Oceania", "capital": "Tarawa", "flagAssetName": "flag_ki", "mapAssetName": "map_ki",
+    "nationalFood": "Karewe", "foodHint": "Freshly tapped sweet coconut tree sap served alongside fresh reef fish.",
+    "traditionalClothes": "Riri", "clothesHint": "Traditional skirts crafted from finely shredded coconut palm leaves.",
+    "popularSport": "Weightlifting & Football", "sportHint": "Proud Pacific island nation competing in international weightlifting events."
+  },
+  {
+    "id": "XK", "name": "Kosovo", "continent": "Europe", "capital": "Pristina", "flagAssetName": "flag_xk", "mapAssetName": "map_xk",
+    "nationalFood": "Flija", "foodHint": "Multi-layered pancake-like pastry baked with cream, butter, and kajmak over open embers.",
+    "traditionalClothes": "Pelesh", "clothesHint": "White wool felt caps worn by men alongside embroidered Albanian folk vests.",
+    "popularSport": "Judo & Football", "sportHint": "Produces multiple Olympic gold-medal judo champions on the world stage."
+  },
+  {
+    "id": "KW", "name": "Kuwait", "continent": "Asia", "capital": "Kuwait City", "flagAssetName": "flag_kw", "mapAssetName": "map_kw",
+    "nationalFood": "Machboos", "foodHint": "Spiced rice dish cooked with tender mutton or chicken, flavored with dried lime and saffron.",
+    "traditionalClothes": "Dishdasha & Ghutra", "clothesHint": "Crisp white ankle-length tunic paired with a patterned headscarf and black cord.",
+    "popularSport": "Football", "sportHint": "Historic Gulf Cup champions and passionate regional football supporters."
+  },
+  {
+    "id": "KG", "name": "Kyrgyzstan", "continent": "Asia", "capital": "Bishkek", "flagAssetName": "flag_kg", "mapAssetName": "map_kg",
+    "nationalFood": "Beshbarmak", "foodHint": "Boiled meat dish served over handmade noodles with rich onion broth.",
+    "traditionalClothes": "Ak-Kalpak", "clothesHint": "A traditional white felt hat embroidered with black patterns symbolizing mountain peaks.",
+    "popularSport": "Wrestling & Kok-Boru", "sportHint": "Renowned for traditional nomadic horseback team games and Olympic wrestling medals."
+  },
+  {
+    "id": "LA", "name": "Laos", "continent": "Asia", "capital": "Vientiane", "flagAssetName": "flag_la", "mapAssetName": "map_la",
+    "nationalFood": "Larb & Sticky Rice", "foodHint": "A zesty minced meat salad spiced with mint, lime, chilies, served with glutinous rice.",
+    "traditionalClothes": "Sinh", "clothesHint": "A traditional tubular silk skirt worn by women, featuring intricate embroidered hems.",
+    "popularSport": "Muay Lao & Football", "sportHint": "Traditional kickboxing martial art and regional sporting competitions."
+  },
+  {
+    "id": "LV", "name": "Latvia", "continent": "Europe", "capital": "Riga", "flagAssetName": "flag_lv", "mapAssetName": "map_lv",
+    "nationalFood": "Jāņu siers & Sklandrausis", "foodHint": "Traditional caraway seed curd cheese served with sweet potato-carrot rye pastry tarts.",
+    "traditionalClothes": "Tautas tērps", "clothesHint": "Linen embroidered shirts paired with woolen striped skirts and amber bead necklaces.",
+    "popularSport": "Ice Hockey & Basketball", "sportHint": "Passionate ice hockey nation with dedicated fans filling international arenas."
+  },
+  {
+    "id": "LB", "name": "Lebanon", "continent": "Asia", "capital": "Beirut", "flagAssetName": "flag_lb", "mapAssetName": "map_lb",
+    "nationalFood": "Kibbeh & Tabbouleh", "foodHint": "Bulgur and minced meat croquettes served with finely chopped parsley, mint, and tomato salad.",
+    "traditionalClothes": "Sirwal & Tarboosh", "clothesHint": "Baggy trousers paired with a traditional red fez hat for men.",
+    "popularSport": "Basketball & Football", "sportHint": "Vibrant regional basketball leagues and passionate football fandom."
+  },
+  {
+    "id": "LS", "name": "Lesotho", "continent": "Africa", "capital": "Maseru", "flagAssetName": "flag_ls", "mapAssetName": "map_ls",
+    "nationalFood": "Papa & Motoho", "foodHint": "Stiff maize meal porridge served with fermented sorghum porridge.",
+    "traditionalClothes": "Basotho Blanket", "clothesHint": "Distinctive patterned wool blankets worn draped around the shoulders for mountain warmth.",
+    "popularSport": "Football & Athletics", "sportHint": "Mountain kingdom known for endurance runners and regional football matches."
+  },
+  {
+    "id": "LR", "name": "Liberia", "continent": "Africa", "capital": "Monrovia", "flagAssetName": "flag_lr", "mapAssetName": "map_lr",
+    "nationalFood": "Jollof Rice & Cassava Leaf", "foodHint": "Rice cooked in tomato stew alongside rich cassava leaf greens and palm oil.",
+    "traditionalClothes": "Country Cloth", "clothesHint": "Hand-spun cotton fabric woven on narrow strip looms into vibrant wraps.",
+    "popularSport": "Football", "sportHint": "Produced the legendary Ballon d'Or winner George Weah."
+  },
+  {
+    "id": "LY", "name": "Libya", "continent": "Africa", "capital": "Tripoli", "flagAssetName": "flag_ly", "mapAssetName": "map_ly",
+    "nationalFood": "Bazin", "foodHint": "A stiff dome-shaped dough made of barley flour, served with tomato meat stew and eggs.",
+    "traditionalClothes": "Jerd & Farasha", "clothesHint": "Traditional draped woolen white cloth worn by men and embroidered silk robes for women.",
+    "popularSport": "Football", "sportHint": "The national team is known as the Mediterranean Knights."
+  },
+  {
+    "id": "LI", "name": "Liechtenstein", "continent": "Europe", "capital": "Vaduz", "flagAssetName": "flag_li", "mapAssetName": "map_li",
+    "nationalFood": "Käsknöpfle", "foodHint": "Small egg noodles mixed with melted alpine cheese and topped with roasted onions.",
+    "traditionalClothes": "Tracht", "clothesHint": "Alpine folk costume featuring embroidered velvet bodices and silk headscarves.",
+    "popularSport": "Alpine Skiing", "sportHint": "Holds one of the highest numbers of Olympic winter medals per capita in the world."
+  },
+  {
+    "id": "LT", "name": "Lithuania", "continent": "Europe", "capital": "Vilnius", "flagAssetName": "flag_lt", "mapAssetName": "map_lt",
+    "nationalFood": "Cepelinai", "foodHint": "Large potato dumplings stuffed with minced meat or cottage cheese, drizzled with bacon cream sauce.",
+    "traditionalClothes": "Nacionaliniai rūbai", "clothesHint": "Striped wool aprons, linen shirts, and amber jewelry heritage.",
+    "popularSport": "Basketball", "sportHint": "Basketball is practically a national religion, yielding legendary European championship titles."
+  },
+  {
+    "id": "LU", "name": "Luxembourg", "continent": "Europe", "capital": "Luxembourg City", "flagAssetName": "flag_lu", "mapAssetName": "map_lu",
+    "nationalFood": "Judd mat Gaardebounen", "foodHint": "Smoked pork collar served with broad beans in a creamy potato sauce.",
+    "traditionalClothes": "Lëtzebuerger Tracht", "clothesHint": "Traditional European folk garments preserved in historical cultural festivals.",
+    "popularSport": "Cycling & Football", "sportHint": "Famous for legendary Tour de France cycling champions like Charly Gaul."
+  },
+  {
+    "id": "MO", "name": "Macau", "continent": "Asia", "capital": "Macau", "flagAssetName": "flag_mo", "mapAssetName": "map_mo",
+    "nationalFood": "Macanese Pork Chop Bun", "foodHint": "Crispy toasted bun stuffed with a seasoned, bone-in fried pork chop.",
+    "traditionalClothes": "Patuá Attire", "clothesHint": "Fusion of Portuguese colonial garments and traditional Chinese silk attire.",
+    "popularSport": "Grand Prix Racing", "sportHint": "Host of the legendary Guia Circuit Macau Formula 3 Grand Prix race."
+  },
+  {
+    "id": "MG", "name": "Madagascar", "continent": "Africa", "capital": "Antananarivo", "flagAssetName": "flag_mg", "mapAssetName": "map_mg",
+    "nationalFood": "Romazava", "foodHint": "A fragrant clear beef and pork stew cooked with leafy green brèdes plants and ginger.",
+    "traditionalClothes": "Lamba", "clothesHint": "A rectangular length of woven silk or cotton cloth wrapped gracefully around the body.",
+    "popularSport": "Petanque & Rugby", "sportHint": "World champions in petanque (boules) and passionate rugby enthusiasts."
+  },
+  {
+    "id": "MW", "name": "Malawi", "continent": "Africa", "capital": "Lilongwe", "flagAssetName": "flag_mw", "mapAssetName": "map_mw",
+    "nationalFood": "Nsima", "foodHint": "Thick maize flour porridge served alongside chambo fish from Lake Malawi or greens.",
+    "traditionalClothes": "Chitenje", "clothesHint": "Vibrant wax-print cotton fabric wrapped around the waist as skirts or head wraps.",
+    "popularSport": "Football", "sportHint": "The national team is nicknamed the Flames, competing across African qualifiers."
+  },
+  {
+    "id": "MY", "name": "Malaysia", "continent": "Asia", "capital": "Kuala Lumpur", "flagAssetName": "flag_my", "mapAssetName": "map_my",
+    "nationalFood": "Nasi Lemak", "foodHint": "Fragrant rice cooked in coconut milk and pandan leaf, served with anchovies, peanuts, and sambal.",
+    "traditionalClothes": "Baju Melayu & Baju Kurung", "clothesHint": "Tailored tunic and trousers for men and elegant loose-fitting blouses with skirts for women.",
+    "popularSport": "Badminton & Sepak Takraw", "sportHint": "Dominant in international badminton championships and native kick-volleyball."
+  },
+  {
+    "id": "MV", "name": "Maldives", "continent": "Asia", "capital": "Malé", "flagAssetName": "flag_mv", "mapAssetName": "map_mv",
+    "nationalFood": "Mas Huni", "foodHint": "Shredded smoked tuna mixed with grated coconut, onions, and chili, served with roshi flatbread.",
+    "traditionalClothes": "Meynaz & Dhivehi Libaas", "clothesHint": "Embroidered collar dresses paired with sarongs reflecting island heritage.",
+    "popularSport": "Football & Surfing", "sportHint": "World-famous turquoise coral atolls attracting international surfing champions."
+  },
+  {
+    "id": "ML", "name": "Mali", "continent": "Africa", "capital": "Bamako", "flagAssetName": "flag_ml", "mapAssetName": "map_ml",
+    "nationalFood": "Tiga Deguena", "foodHint": "Rich peanut butter stew cooked with lamb or chicken, okra, and sweet potatoes.",
+    "traditionalClothes": "Bogolanfini (Mud Cloth)", "clothesHint": "Handmade cotton fabric dyed with fermented river mud featuring geometric symbols.",
+    "popularSport": "Football", "sportHint": "The Eagles national team features world-class international football talent."
+  },
+  {
+    "id": "MT", "name": "Malta", "continent": "Europe", "capital": "Valletta", "flagAssetName": "flag_mt", "mapAssetName": "map_mt",
+    "nationalFood": "Pastizzi & Fenkata", "foodHint": "Flaky ricotta cheese or mushy pea pastries alongside traditional stewed rabbit.",
+    "traditionalClothes": "Għonnella (Faldetta)", "clothesHint": "Traditional black stiff hooded cloak worn by Maltese women in historical eras.",
+    "popularSport": "Football & Water Polo", "sportHint": "Strong Mediterranean aquatic sports and passionate football leagues."
+  },
+  {
+    "id": "MH", "name": "Marshall Islands", "continent": "Oceania", "capital": "Majuro", "flagAssetName": "flag_mh", "mapAssetName": "map_mh",
+    "nationalFood": "Breadfruit & Coconut Fish", "foodHint": "Fresh lagoon fish cooked with starchy breadfruit and fresh coconut cream.",
+    "traditionalClothes": "Kallib", "clothesHint": "Woven pandanus leaf mats and lightweight island garments.",
+    "popularSport": "Basketball & Outrigger Canoeing", "sportHint": "Traditional ocean outrigger canoe racing across Pacific atoll lagoons."
+  },
+  {
+    "id": "MR", "name": "Mauritania", "continent": "Africa", "capital": "Nouakchott", "flagAssetName": "flag_mr", "mapAssetName": "map_mr",
+    "nationalFood": "Thieboudienne", "foodHint": "One-pot fish and rice dish cooked with rich tomato sauce and vegetables.",
+    "traditionalClothes": "Mhalla & Deraa", "clothesHint": "Flowing blue and white nomadic robes worn across the Sahara desert.",
+    "popularSport": "Football", "sportHint": "The Al-Murabitun team has made inspiring qualifications in African tournaments."
+  },
+  {
+    "id": "MU", "name": "Mauritius", "continent": "Africa", "capital": "Port Louis", "flagAssetName": "flag_mu", "mapAssetName": "map_mu",
+    "nationalFood": "Dholl Puri", "foodHint": "Flatbread stuffed with yellow split peas, served with bean curry and tomato chutney.",
+    "traditionalClothes": "Sari & Sega Attire", "clothesHint": "Vibrant flowing skirts designed for energetic Sega island folk dances.",
+    "popularSport": "Football & Horse Racing", "sportHint": "Home to the historic Champ de Mars racecourse, one of the oldest in the world."
+  },
+  {
+    "id": "MX", "name": "Mexico", "continent": "North America", "capital": "Mexico City", "flagAssetName": "flag_mx", "mapAssetName": "map_mx",
+    "nationalFood": "Tacos al Pastor & Mole", "foodHint": "Spit-grilled pork tacos with pineapple on corn tortillas, and rich chocolate chili mole sauce.",
+    "traditionalClothes": "China Poblana & Charro", "clothesHint": "Embroidered vibrant dresses for women and ornate silver-studded horseman suits for men.",
+    "popularSport": "Football & Lucha Libre", "sportHint": "Famous for passionate football fandom and iconic masked Lucha Libre wrestling."
+  },
+  {
+    "id": "FM", "name": "Micronesia", "continent": "Oceania", "capital": "Palikir", "flagAssetName": "flag_fm", "mapAssetName": "map_fm",
+    "nationalFood": "Breadfruit & Taro Soup", "foodHint": "Starchy root crops boiled in coconut milk with fresh lagoon reef fish.",
+    "traditionalClothes": "Lavalava", "clothesHint": "Colorful traditional island wrap-around skirts.",
+    "popularSport": "Basketball & Baseball", "sportHint": "Popular Pacific island sports played across island state communities."
+  },
+  {
+    "id": "MD", "name": "Moldova", "continent": "Europe", "capital": "Chisinau", "flagAssetName": "flag_md", "mapAssetName": "map_md",
+    "nationalFood": "Mămăligă", "foodHint": "Yellow cornmeal porridge served hot with sour cream, cottage cheese, and pork stew.",
+    "traditionalClothes": "IE Moldovenească", "clothesHint": "White linen blouses embroidered with intricate black and red geometric patterns.",
+    "popularSport": "Football & Wrestling", "sportHint": "Strong European sporting presence in combat wrestling and football."
+  },
+  {
+    "id": "MC", "name": "Monaco", "continent": "Europe", "capital": "Monaco", "flagAssetName": "flag_mc", "mapAssetName": "map_mc",
+    "nationalFood": "Barbajuan", "foodHint": "Small deep-fried pastry fritters stuffed with Swiss chard, ricotta, leeks, and herbs.",
+    "traditionalClothes": "Monegasque Folk Costume", "clothesHint": "Red and white heritage folk garments worn during national saint celebrations.",
+    "popularSport": "Formula 1 Racing", "sportHint": "Host of the world-famous glamorous Circuit de Monaco street Grand Prix."
+  },
+  {
+    "id": "MN", "name": "Mongolia", "continent": "Asia", "capital": "Ulaanbaatar", "flagAssetName": "flag_mn", "mapAssetName": "map_mn",
+    "nationalFood": "Buuz & Khorkhog", "foodHint": "Steamed mutton dumplings and stone-cooked meat roasted inside sealed metal containers.",
+    "traditionalClothes": "Deel", "clothesHint": "A traditional calf-length tunic fastened with a long silk sash belt across the steppes.",
+    "popularSport": "Naadam (Wrestling, Archery, Horse Racing)", "sportHint": "The 'Three Manly Skills' festival celebrating nomadic athletic heritage."
+  },
+  {
+    "id": "ME", "name": "Montenegro", "continent": "Europe", "capital": "Podgorica", "flagAssetName": "flag_me", "mapAssetName": "map_me",
+    "nationalFood": "Njegoški pršut", "foodHint": "Dry-cured smoked ham delicacy produced in the mountain village of Njeguši.",
+    "traditionalClothes": "Montenegrin Folk Dress", "clothesHint": "Red velvet waistcoats, gold embroidery, and traditional round velvet caps.",
+    "popularSport": "Water Polo & Basketball", "sportHint": "A global powerhouse in international water polo tournaments."
+  },
+  {
+    "id": "MA", "name": "Morocco", "continent": "Africa", "capital": "Rabat", "flagAssetName": "flag_ma", "mapAssetName": "map_ma",
+    "nationalFood": "Couscous & Tagine", "foodHint": "Slow-cooked savory meat and vegetable stew prepared in a conical clay pot.",
+    "traditionalClothes": "Djellaba & Caftan", "clothesHint": "Long, loose-fitting hooded robe with embroidered sleeves for men and ornate silk dresses for women.",
+    "popularSport": "Football", "sportHint": "Made history as the first African nation to reach the FIFA World Cup semi-finals in 2022."
+  },
+  {
+    "id": "MZ", "name": "Mozambique", "continent": "Africa", "capital": "Maputo", "flagAssetName": "flag_mz", "mapAssetName": "map_mz",
+    "nationalFood": "Piri-Piri Prawns", "foodHint": "Succulent prawns grilled in a fiery African bird's eye chili and garlic sauce.",
+    "traditionalClothes": "Cabo Delgado Capulana", "clothesHint": "Vibrant printed cotton fabric wraps worn as skirts and head coverings.",
+    "popularSport": "Football", "sportHint": "The Mambas national team competes fiercely in southern African football tournaments."
+  },
+  {
+    "id": "MM", "name": "Myanmar", "continent": "Asia", "capital": "Naypyidaw", "flagAssetName": "flag_mm", "mapAssetName": "map_mm",
+    "nationalFood": "Mohinga", "foodHint": "Rich catfish chowder simmered with lemongrass, ginger, garlic, and crispy chickpea fritters.",
+    "traditionalClothes": "Longyi", "clothesHint": "A tube of fabric tied around the waist worn by both men and women.",
+    "popularSport": "Lethwei & Chinlone", "sportHint": "Burmese bare-knuckle boxing and traditional rattan ball juggling sport."
+  },
+  {
+    "id": "NA", "name": "Namibia", "continent": "Africa", "capital": "Windhoek", "flagAssetName": "flag_na", "mapAssetName": "map_na",
+    "nationalFood": "Kapana", "foodHint": "Strips of beef grilled over open flames by street vendors and spiced with chili salt.",
+    "traditionalClothes": "Herero Victorian Dress", "clothesHint": "Voluminous Victorian-style dresses paired with horned headdresses.",
+    "popularSport": "Rugby Union", "sportHint": "The Welwitschias national team regularly competes in Rugby World Cup tournaments."
+  },
+  {
+    "id": "NR", "name": "Nauru", "continent": "Oceania", "capital": "Yaren", "flagAssetName": "flag_nr", "mapAssetName": "map_nr",
+    "nationalFood": "Coconut Fish & Pandanus", "foodHint": "Fresh reef fish baked with coconut cream and tropical island fruits.",
+    "traditionalClothes": "Island Wrap", "clothesHint": "Lightweight tropical cotton garments suited for island humidity.",
+    "popularSport": "Australian Rules Football & Weightlifting", "sportHint": "Immensely passionate about Australian Rules footy and Olympic weightlifting."
+  },
+  {
+    "id": "NP", "name": "Nepal", "continent": "Asia", "capital": "Kathmandu", "flagAssetName": "flag_np", "mapAssetName": "map_np",
+    "nationalFood": "Dal Bhat & Momo", "foodHint": "Steamed lentil soup served over rice with spiced dumplings.",
+    "traditionalClothes": "Daura Suruwal & Gunyo Cholo", "clothesHint": "Traditional crossover tunic with trousers for men and sari-like garments for women.",
+    "popularSport": "Football & Cricket", "sportHint": "Growing passionate cricket nation with iconic Himalayan mountain backdrops."
+  },
+  {
+    "id": "NL", "name": "Netherlands", "continent": "Europe", "capital": "Amsterdam", "flagAssetName": "flag_nl", "mapAssetName": "map_nl",
+    "nationalFood": "Stroopwafel & Bitterballen", "foodHint": "Thin waffle cookies joined with caramel syrup filling, and crispy savory meat ragout balls.",
+    "traditionalClothes": "Klederdracht & Wooden Clogs", "clothesHint": "Traditional regional Dutch dresses, bonnets, and carved wooden klompen shoes.",
+    "popularSport": "Football & Speed Skating", "sportHint": "Legendary total football heritage and Olympic speed skating dominance."
+  },
+  {
+    "id": "NZ", "name": "New Zealand", "continent": "Oceania", "capital": "Wellington", "flagAssetName": "flag_nz", "mapAssetName": "map_nz",
+    "nationalFood": "Hangi & Pavlova", "foodHint": "Meat and root vegetables slow-cooked in an underground earth oven, paired with meringue cake.",
+    "traditionalClothes": "Kahu Kiwi (Feather Cloak)", "clothesHint": "Ceremonial cloaks woven from native bird feathers worn by Maori chiefs.",
+    "popularSport": "Rugby Union (All Blacks)", "sportHint": "Home to the legendary All Blacks rugby team famous for the pre-match Haka war dance."
+  },
+  {
+    "id": "NI", "name": "Nicaragua", "continent": "North America", "capital": "Managua", "flagAssetName": "flag_ni", "mapAssetName": "map_ni",
+    "nationalFood": "Gallo Pinto & Nacatamal", "foodHint": "Stir-fried rice and beans accompanied by large corn dough parcels stuffed with meat and potatoes.",
+    "traditionalClothes": "Traje de Huipil", "clothesHint": "White embroidered blouses paired with ruffled skirts for folkloric dancing.",
+    "popularSport": "Baseball", "sportHint": "Baseball is the beloved national pastime, producing Major League players."
+  },
+  {
+    "id": "NE", "name": "Niger", "continent": "Africa", "capital": "Niamey", "flagAssetName": "flag_ne", "mapAssetName": "map_ne",
+    "nationalFood": "Dambou", "foodHint": "Semolina couscous steamed with moringa leaves and minced meat.",
+    "traditionalClothes": "Boubou & Tagelmust", "clothesHint": "Flowing desert robes and indigo-dyed head wraps worn by Tuareg nomads.",
+    "popularSport": "Football", "sportHint": "The Menas national team competes in West African regional championships."
+  },
+  {
+    "id": "NG", "name": "Nigeria", "continent": "Africa", "capital": "Abuja", "flagAssetName": "flag_ng", "mapAssetName": "map_ng",
+    "nationalFood": "Jollof Rice & Pounded Yam", "foodHint": "Smoky party rice cooked in rich tomato broth served with pounded yam and egusi soup.",
+    "traditionalClothes": "Agbada & Gele", "clothesHint": "Flowing majestic three-piece robes for men and elaborate twisted head-ties for women.",
+    "popularSport": "Football", "sportHint": "The Super Eagles team is a powerhouse of African football with global superstars."
+  },
+  {
+    "id": "KP", "name": "North Korea", "continent": "Asia", "capital": "Pyongyang", "flagAssetName": "flag_kp", "mapAssetName": "map_kp",
+    "nationalFood": "Pyongyang Cold Noodles (Naengmyeon)", "foodHint": "Chewy buckwheat noodles served in an icy chilled savory broth with beef and pear slices.",
+    "traditionalClothes": "Choson-ot (Hanbok)", "clothesHint": "Traditional wrap-around dress featuring high-waisted skirts and cropped jackets.",
+    "popularSport": "Football & Weightlifting", "sportHint": "Noted for surprising World Cup runs and dominant Olympic weightlifters."
+  },
+  {
+    "id": "MK", "name": "North Macedonia", "continent": "Europe", "capital": "Skopje", "flagAssetName": "flag_mk", "mapAssetName": "map_mk",
+    "nationalFood": "Tavče Gravče", "foodHint": "Baked white beans simmered with onions, peppers, and paprika in a traditional earthenware pot.",
+    "traditionalClothes": "Macedonian Folk Costume", "clothesHint": "Heavy wool garments adorned with intricate red embroidery and coin necklaces.",
+    "popularSport": "Football & Handball", "sportHint": "Historic qualification for the UEFA Euro tournament and EHF handball champions."
+  },
+  {
+    "id": "NO", "name": "Norway", "continent": "Europe", "capital": "Oslo", "flagAssetName": "flag_no", "mapAssetName": "map_no",
+    "nationalFood": "Fårikål", "foodHint": "Traditional mutton and cabbage stew simmered for hours with whole black peppercorns.",
+    "traditionalClothes": "Bunad", "clothesHint": "Embroidered Norwegian folk costumes featuring silver brooches and woolen shawls.",
+    "popularSport": "Cross-Country Skiing", "sportHint": "The most successful nation in Winter Olympic Games history."
+  },
+  {
+    "id": "OM", "name": "Oman", "continent": "Asia", "capital": "Muscat", "flagAssetName": "flag_om", "mapAssetName": "map_om",
+    "nationalFood": "Shuwa", "foodHint": "Marinated lamb slow-roasted in an underground sand oven for up to 48 hours.",
+    "traditionalClothes": "Kandura & Kumma", "clothesHint": "Ankle-length collarless robe paired with an embroidered round cap and curved khanjar dagger.",
+    "popularSport": "Camel Racing & Football", "sportHint": "Traditional Arabian Gulf camel racing and regional football championships."
+  },
+  {
+    "id": "PK", "name": "Pakistan", "continent": "Asia", "capital": "Islamabad", "flagAssetName": "flag_pk", "mapAssetName": "map_pk",
+    "nationalFood": "Biryani & Nihari", "foodHint": "Aromatic spiced layered rice with meat, and slow-cooked shank meat stew with rich marrow.",
+    "traditionalClothes": "Shalwar Kameez", "clothesHint": "A classic matching tunic shirt and baggy trousers worn across all provinces.",
+    "popularSport": "Cricket & Field Hockey", "sportHint": "Cricket is a massive national passion, alongside legendary Olympic field hockey titles."
+  },
+  {
+    "id": "PW", "name": "Palau", "continent": "Oceania", "capital": "Ngerulmud", "flagAssetName": "flag_pw", "mapAssetName": "map_pw",
+    "nationalFood": "Cassava Soup & Seafood", "foodHint": "Fresh tropical lagoon fish cooked with starchy cassava root and coconut milk.",
+    "traditionalClothes": "Klbedall", "clothesHint": "Traditional Micronesian woven plant fiber island garments.",
+    "popularSport": "Scuba Diving & Baseball", "sportHint": "World-renowned diving destination with strong American baseball influence."
+  },
+  {
+    "id": "PS", "name": "Palestine", "continent": "Asia", "capital": "Ramallah", "flagAssetName": "flag_ps", "mapAssetName": "map_ps",
+    "nationalFood": "Musakhan", "foodHint": "Roasted chicken baked over flatbread smothered in sweet caramelized onions, sumac, and olive oil.",
+    "traditionalClothes": "Tatreez Embroidered Thobe", "clothesHint": "Hand-stitched black linen dresses detailed with cross-stitch geometric embroidery.",
+    "popularSport": "Football", "sportHint": "The national team inspires immense pride across domestic and international fixtures."
+  },
+  {
+    "id": "PA", "name": "Panama", "continent": "North America", "capital": "Panama City", "flagAssetName": "flag_pa", "mapAssetName": "map_pa",
+    "nationalFood": "Sancocho", "foodHint": "A hearty chicken soup cooked with ñame root, corn, culantro, and oregano.",
+    "traditionalClothes": "Pollera Panameña", "clothesHint": "Exquisite handcrafted white linen dresses adorned with intricate floral embroidery and gold hair combs.",
+    "popularSport": "Baseball & Football", "sportHint": "Produces major league baseball players and passionate football fans."
+  },
+  {
+    "id": "PG", "name": "Papua New Guinea", "continent": "Oceania", "capital": "Port Moresby", "flagAssetName": "flag_pg", "mapAssetName": "map_pg",
+    "nationalFood": "Mumu", "foodHint": "Pork, sweet potatoes, and greens cooked in an earth oven heated with hot stones.",
+    "traditionalClothes": "Singsing Bilas", "clothesHint": "Elaborate tribal body paint, bird-of-paradise feather headdresses, and shell ornaments.",
+    "popularSport": "Rugby League", "sportHint": "Rugby League is celebrated as the undisputed national religion."
+  },
+  {
+    "id": "PY", "name": "Paraguay", "continent": "South America", "capital": "Asunción", "flagAssetName": "flag_py", "mapAssetName": "map_py",
+    "nationalFood": "Sopa Paraguaya", "foodHint": "A rich baked cornbread made with cheese, milk, onions, and cornmeal.",
+    "traditionalClothes": "Ao Poi", "clothesHint": "Fine traditional hand-embroidered white cotton garments.",
+    "popularSport": "Football", "sportHint": "The Albirroja national team has achieved legendary World Cup upsets."
+  },
+  {
+    "id": "PE", "name": "Peru", "continent": "South America", "capital": "Lima", "flagAssetName": "flag_pe", "mapAssetName": "map_pe",
+    "nationalFood": "Ceviche", "foodHint": "Fresh raw fish cured in lime juice, spiced with ají amarillo chili, red onions, and sweet potato.",
+    "traditionalClothes": "Andean Poncho & Chullo", "clothesHint": "Colorful woven alpaca wool ponchos and knitted ear-flap hats from the Andes.",
+    "popularSport": "Football & Volleyball", "sportHint": "Fervent football culture and historic Olympic women's volleyball medals."
+  },
+  {
+    "id": "PH", "name": "Philippines", "continent": "Asia", "capital": "Manila", "flagAssetName": "flag_ph", "mapAssetName": "map_ph",
+    "nationalFood": "Adobo & Sinigang", "foodHint": "Tender meat marinated in soy sauce, vinegar, and garlic, and sour tamarind broth soup.",
+    "traditionalClothes": "Barong Tagalog & Filipiniana", "clothesHint": "Sheer embroidered pineapple fiber formal shirts for men and butterfly-sleeve dresses for women.",
+    "popularSport": "Basketball & Boxing", "sportHint": "A basketball-obsessed nation that has also produced legendary boxing champions like Manny Pacquiao."
+  },
+  {
+    "id": "PL", "name": "Poland", "continent": "Europe", "capital": "Warsaw", "flagAssetName": "flag_pl", "mapAssetName": "map_pl",
+    "nationalFood": "Pierogi & Bigos", "foodHint": "Filled potato and cheese dumplings alongside hunter's stew of sauerkraut and meats.",
+    "traditionalClothes": "Krakowski Strój", "clothesHint": "Peacock feather hats, embroidered vests, and red wool coats from Kraków.",
+    "popularSport": "Football & Volleyball", "sportHint": "World volleyball champions and passionate football enthusiasts."
+  },
+  {
+    "id": "PT", "name": "Portugal", "continent": "Europe", "capital": "Lisbon", "flagAssetName": "flag_pt", "mapAssetName": "map_pt",
+    "nationalFood": "Bacalhau à Brás & Pastéis de Nata", "foodHint": "Shredded salt cod with onions and matchstick potatoes, and flaky egg custard tarts.",
+    "traditionalClothes": "Viana do Castelo Costume", "clothesHint": "Embroidered red woolen vests, gold filigree necklaces, and swirling aprons.",
+    "popularSport": "Football", "sportHint": "Produced legendary football icons like Cristiano Ronaldo and won Euro 2016."
+  },
+  {
+    "id": "PR", "name": "Puerto Rico", "continent": "North America", "capital": "San Juan", "flagAssetName": "flag_pr", "mapAssetName": "map_pr",
+    "nationalFood": "Mofongo", "foodHint": "Fried green plantains mashed together with garlic, pork cracklings, and broth.",
+    "traditionalClothes": "Jíbaro Attire", "clothesHint": "Traditional mountain peasant straw hats and white guayabera shirts.",
+    "popularSport": "Baseball & Boxing", "sportHint": "A powerhouse of Major League Baseball players and world boxing champions."
+  },
+  {
+    "id": "QA", "name": "Qatar", "continent": "Asia", "capital": "Doha", "flagAssetName": "flag_qa", "mapAssetName": "map_qa",
+    "nationalFood": "Machboos", "foodHint": "Spiced rice dish slow-cooked with lamb, chicken, or fish, garnished with roasted nuts.",
+    "traditionalClothes": "Thobe & Ghutra", "clothesHint": "Traditional white thobe paired with a neatly draped red-and-white checkered headscarf.",
+    "popularSport": "Football & Camel Racing", "sportHint": "Host of the historic 2022 FIFA World Cup and Asian Cup champions."
+  },
+  {
+    "id": "RO", "name": "Romania", "continent": "Europe", "capital": "Bucharest", "flagAssetName": "flag_ro", "mapAssetName": "map_ro",
+    "nationalFood": "Sarmale & Mici", "foodHint": "Cabbage rolls stuffed with minced meat and rice, and grilled skinless spiced sausages.",
+    "traditionalClothes": "IE Românească", "clothesHint": "Traditional white embroidered peasant blouses with geometric red-and-black threading.",
+    "popularSport": "Gymnastics & Football", "sportHint": "Legendary gymnastics heritage featuring Nadia Comăneci's historic 10.0 scores."
+  },
+  {
+    "id": "RU", "name": "Russia", "continent": "Europe", "capital": "Moscow", "flagAssetName": "flag_ru", "mapAssetName": "map_ru",
+    "nationalFood": "Borscht & Pelmeni", "foodHint": "Vibrant beet soup served with sour cream, and savory meat dumplings boiled in broth.",
+    "traditionalClothes": "Koshovka & Ushanka", "clothesHint": "Traditional fur winter hats and embroidered peasant sarafan dresses.",
+    "popularSport": "Figure Skating & Ice Hockey", "sportHint": "Historical Olympic superpowers in figure skating, gymnastics, and ice hockey."
+  },
+  {
+    "id": "RW", "name": "Rwanda", "continent": "Africa", "capital": "Kigali", "flagAssetName": "flag_rw", "mapAssetName": "map_rw",
+    "nationalFood": "Ugali & Isombe", "foodHint": "Cornmeal porridge served with mashed cassava leaves, eggplant, and spinach.",
+    "traditionalClothes": "Mushanana", "clothesHint": "An elegant flowing traditional dress featuring a draped sash over one shoulder.",
+    "popularSport": "Cycling & Football", "sportHint": "Known as the 'Land of a Thousand Hills' with a renowned national cycling team."
+  },
+  {
+    "id": "KN", "name": "Saint Kitts and Nevis", "continent": "North America", "capital": "Basseterre", "flagAssetName": "flag_kn", "mapAssetName": "map_kn",
+    "nationalFood": "Stewed Saltfish & Dumplings", "foodHint": "Salted cod fish simmered with seasoned vegetables, served with boiled dumplings and plantains.",
+    "traditionalClothes": "Carnival Masquerade Costume", "clothesHint": "Colorful feathered carnival outfits paired with wire-screen masks.",
+    "popularSport": "Cricket", "sportHint": "West Indies cricket heritage draws passionate island spectators."
+  },
+  {
+    "id": "LC", "name": "Saint Lucia", "continent": "North America", "capital": "Castries", "flagAssetName": "flag_lc", "mapAssetName": "map_lc",
+    "nationalFood": "Green Fig and Saltfish", "foodHint": "Boiled green bananas served with savory spiced salted cod fish in coconut sauce.",
+    "traditionalClothes": "Joumé Kwéyòl", "clothesHint": "Traditional madras fabric dresses celebrating Creole cultural heritage.",
+    "popularSport": "Cricket", "sportHint": "Produces world-class West Indian cricket players and Olympic athletes."
+  },
+  {
+    "id": "VC", "name": "Saint Vincent and the Grenadines", "continent": "North America", "capital": "Kingstown", "flagAssetName": "flag_vc", "mapAssetName": "map_vc",
+    "nationalFood": "Fried Jackfish and Roast Breadfruit", "foodHint": "Crispy fried local fish served with roasted starchy breadfruit and garlic sauce.",
+    "traditionalClothes": "Garifuna Festival Dress", "clothesHint": "Bright yellow, black, and red traditional African-Caribbean garments.",
+    "popularSport": "Cricket", "sportHint": "Passionate cricket culture across the islands."
+  },
+  {
+    "id": "WS", "name": "Samoa", "continent": "Oceania", "capital": "Apia", "flagAssetName": "flag_ws", "mapAssetName": "map_ws",
+    "nationalFood": "Oka i Sika", "foodHint": "Raw fish cured in lemon juice and coconut milk with onions and chili.",
+    "traditionalClothes": "Pe'a & Lava-lava", "clothesHint": "Traditional lava-lava wraps and intricate cultural body tatau (tattoos).",
+    "popularSport": "Rugby Union", "sportHint": "Renowned for the fierce Manu Samoa rugby team and pre-match Siva Tau war dance."
+  },
+  {
+    "id": "SM", "name": "San Marino", "continent": "Europe", "capital": "San Marino", "flagAssetName": "flag_sm", "mapAssetName": "map_sm",
+    "nationalFood": "Torta Tre Monti", "foodHint": "Crispy wafer layers filled with chocolate cream glaze, named after the three towers.",
+    "traditionalClothes": "Sammarinese Folk Costume", "clothesHint": "Historical Renaissance-era velvet and silk heritage costumes.",
+    "popularSport": "Football", "sportHint": "One of the world's smallest sovereign republics with passionate national football pride."
+  },
+  {
+    "id": "ST", "name": "Sao Tome and Principe", "continent": "Africa", "capital": "São Tomé", "flagAssetName": "flag_st", "mapAssetName": "map_st",
+    "nationalFood": "Calulu", "foodHint": "Smoked fish stew cooked with okra, eggplant, palm oil, and sweet potato leaves.",
+    "traditionalClothes": "Tchiloli Costume", "clothesHint": "Theatrical European-influenced Renaissance costumes worn during local dance dramas.",
+    "popularSport": "Football", "sportHint": "The national team represents this tranquil volcanic island nation."
+  },
+  {
+    "id": "SA", "name": "Saudi Arabia", "continent": "Asia", "capital": "Riyadh", "flagAssetName": "flag_sa", "mapAssetName": "map_sa",
+    "nationalFood": "Kabsa", "foodHint": "A mixed rice dish cooked with long-grain rice, meat, vegetables, and intense spices.",
+    "traditionalClothes": "Thobe & Shemagh", "clothesHint": "Traditional white thobe paired with a red-and-white checkered headscarf and agal cord.",
+    "popularSport": "Football & Camel Racing", "sportHint": "Rapidly growing global sporting hub hosting major football leagues and grand prix races."
+  },
+  {
+    "id": "GB-SCT", "name": "Scotland", "continent": "Europe", "capital": "Edinburgh", "flagAssetName": "flag_gb_sct", "mapAssetName": "map_gb_sct",
+    "nationalFood": "Haggis, Neeps and Tatties", "foodHint": "Savory sheep pudding served with mashed turnips and potatoes.",
+    "traditionalClothes": "Kilt & Tartan Plaid", "clothesHint": "Traditional pleated tartan wool kilt paired with a sporran pouch and wool hose.",
+    "popularSport": "Football & Rugby Union", "sportHint": "The birthplace of golf and historic international football fixtures."
+  },
+  {
+    "id": "SN", "name": "Senegal", "continent": "Africa", "capital": "Dakar", "flagAssetName": "flag_sn", "mapAssetName": "map_sn",
+    "nationalFood": "Thieboudienne", "foodHint": "National dish of fish, broken rice, and vegetables cooked in rich tomato sauce.",
+    "traditionalClothes": "Boubou", "clothesHint": "Grand flowing embroidered cotton garments worn across West Africa.",
+    "popularSport": "Wrestling (La Lutte) & Football", "sportHint": "Traditional Senegalese wrestling (Laamb) is the most celebrated national spectator sport."
+  },
+  {
+    "id": "RS", "name": "Serbia", "continent": "Europe", "capital": "Belgrade", "flagAssetName": "flag_rs", "mapAssetName": "map_rs",
+    "nationalFood": "Ćevapi & Pljeskavica", "foodHint": "Grilled minced meat rolls or seasoned beef patties served inside warm lepinja flatbread.",
+    "traditionalClothes": "Srpska Narodna Nošnja", "clothesHint": "Hand-knitted wool socks (opanci), embroidered vests, and traditional round caps.",
+    "popularSport": "Tennis & Basketball", "sportHint": "Produces legendary global sports icons like Novak Djokovic and elite basketball stars."
+  },
+  {
+    "id": "SC", "name": "Seychelles", "continent": "Africa", "capital": "Victoria", "flagAssetName": "flag_sc", "mapAssetName": "map_sc",
+    "nationalFood": "Octopus Curry", "foodHint": "Tender octopus cooked in a rich, spicy coconut curry sauce with turmeric and garlic.",
+    "traditionalClothes": "Kreol Island Attire", "clothesHint": "Lightweight tropical cotton outfits colored with vibrant ocean hues.",
+    "popularSport": "Football & Sailing", "sportHint": "Indian Ocean island nation known for sailing regattas and ocean sports."
+  },
+  {
+    "id": "SL", "name": "Sierra Leone", "continent": "Africa", "capital": "Freetown", "flagAssetName": "flag_sl", "mapAssetName": "map_sl",
+    "nationalFood": "Cassava Leaf Stew", "foodHint": "Finely pounded cassava greens cooked in palm oil with fish, meat, and peanut butter.",
+    "traditionalClothes": "Garra Tie-Dye", "clothesHint": "Hand-dyed indigo and vibrant patterned cotton wraps.",
+    "popularSport": "Football", "sportHint": "The Leone Stars national team commands passionate nationwide support."
+  },
+  {
+    "id": "SG", "name": "Singapore", "continent": "Asia", "capital": "Singapore", "flagAssetName": "flag_sg", "mapAssetName": "map_sg",
+    "nationalFood": "Hainanese Chicken Rice & Chili Crab", "foodHint": "Poached chicken served with seasoned rice and chili-tomato sauce crab.",
+    "traditionalClothes": "Peranakan Kebaya", "clothesHint": "Intricately embroidered translucent blouses paired with batik sarong skirts.",
+    "popularSport": "Football & Formula 1", "sportHint": "Host of the iconic Marina Bay Street Circuit Formula 1 night race."
+  },
+  {
+    "id": "SK", "name": "Slovakia", "continent": "Europe", "capital": "Bratislava", "flagAssetName": "flag_sk", "mapAssetName": "map_sk",
+    "nationalFood": "Bryndzové halušky", "foodHint": "Potato dumplings tossed in pungent sheep's milk cheese and crispy bacon bits.",
+    "traditionalClothes": "Slovenský Kroj", "clothesHint": "Ornate folk embroidery with lace detailing and colorful woolen vests.",
+    "popularSport": "Ice Hockey & Football", "sportHint": "Renowned ice hockey powerhouse with multiple World Championship medals."
+  },
+  {
+    "id": "SI", "name": "Slovenia", "continent": "Europe", "capital": "Ljubljana", "flagAssetName": "flag_si", "mapAssetName": "map_si",
+    "nationalFood": "Kranjska klobasa & Potica", "foodHint": "Traditional Carniolan pork sausage served with rolled nut pastry cake.",
+    "traditionalClothes": "Gorenjska Narodna Nošnja", "clothesHint": "Embroidered aprons, linen shirts, and traditional black felt hats.",
+    "popularSport": "Cycling & Basketball", "sportHint": "Produces elite Tour de France cycling champions and NBA basketball stars."
+  },
+  {
+    "id": "SB", "name": "Solomon Islands", "continent": "Oceania", "capital": "Honiara", "flagAssetName": "flag_sb", "mapAssetName": "map_sb",
+    "nationalFood": "Poi & Baked Fish", "foodHint": "Starchy taro or banana mash served with fresh flame-grilled reef fish.",
+    "traditionalClothes": "Melanesian Wrap", "clothesHint": "Traditional woven plant-fiber skirts and island floral garlands.",
+    "popularSport": "Association Football", "sportHint": "Futsal and beach soccer teams are celebrated across Oceania competitions."
+  },
+  {
+    "id": "SO", "name": "Somalia", "continent": "Africa", "capital": "Mogadishu", "flagAssetName": "flag_so", "mapAssetName": "map_so",
+    "nationalFood": "Canjeero & Hilib Ari", "foodHint": "Spongy flatbread served with spiced goat meat and sweet tea.",
+    "traditionalClothes": "Macawiis & Direh", "clothesHint": "A vibrant sarong wrap for men and shimmering sheer ankle-length dress for women.",
+    "popularSport": "Athletics & Football", "sportHint": "Produces inspiring Olympic distance running athletes."
+  },
+  {
+    "id": "ZA", "name": "South Africa", "continent": "Africa", "capital": "Pretoria", "flagAssetName": "flag_za", "mapAssetName": "map_za",
+    "nationalFood": "Braai & Bobotie", "foodHint": "Traditional social grill with spiced minced meat bake topped with egg custard.",
+    "traditionalClothes": "Ndebele & Zulu Beadwork", "clothesHint": "Striking geometric beaded blankets and brass neck rings symbolizing heritage.",
+    "popularSport": "Rugby Union (Springboks)", "sportHint": "Four-time Rugby World Cup champion Springboks team."
+  },
+  {
+    "id": "KR", "name": "South Korea", "continent": "Asia", "capital": "Seoul", "flagAssetName": "flag_kr", "mapAssetName": "map_kr",
+    "nationalFood": "Kimchi & Bibimbap", "foodHint": "Fermented spicy napa cabbage and mixed rice bowl with vegetables and gochujang.",
+    "traditionalClothes": "Hanbok", "clothesHint": "Traditional Korean dress featuring high-waisted skirts and wrap-around jackets.",
+    "popularSport": "Football & Esports", "sportHint": "Global esports capital and enthusiastic football culture."
+  },
+  {
+    "id": "SS", "name": "South Sudan", "continent": "Africa", "capital": "Juba", "flagAssetName": "flag_ss", "mapAssetName": "map_ss",
+    "nationalFood": "Kisra & Asida", "foodHint": "Sorghum flatbread served alongside rich meat and okra stews.",
+    "traditionalClothes": "Dinka & Nuer Attire", "clothesHint": "Traditional beaded animal skin wraps and ornate body scarification heritage.",
+    "popularSport": "Basketball", "sportHint": "The 'Bright Stars' national basketball team made an inspiring historic Olympic debut."
+  },
+  {
+    "id": "ES", "name": "Spain", "continent": "Europe", "capital": "Madrid", "flagAssetName": "flag_es", "mapAssetName": "map_es",
+    "nationalFood": "Paella & Jamón Ibérico", "foodHint": "Saffron-infused rice pan cooked with seafood or meats, alongside cured acorn-fed ham.",
+    "traditionalClothes": "Flamenco Dress & Traje de corto", "clothesHint": "Ruffled polka-dot dresses for flamenco dancers and short riding jackets for men.",
+    "popularSport": "Football", "sportHint": "Multiple FIFA World Cup and European Champions with legendary club football."
+  },
+  {
+    "id": "LK", "name": "Sri Lanka", "continent": "Asia", "capital": "Colombo", "flagAssetName": "flag_lk", "mapAssetName": "map_lk",
+    "nationalFood": "Rice and Curry & Hoppers", "foodHint": "Aromatic spicy coconut curries served with bowl-shaped crispy fermented rice pancakes.",
+    "traditionalClothes": "Saree & Sarong", "clothesHint": "Kandyan style osariya sarees for women and wrapped sarongs for men.",
+    "popularSport": "Cricket", "sportHint": "World Cup winning cricket champions with immense national devotion."
+  },
+  {
+    "id": "SD", "name": "Sudan", "continent": "Africa", "capital": "Khartoum", "flagAssetName": "flag_sd", "mapAssetName": "map_sd",
+    "nationalFood": "Ful Medames", "foodHint": "Slow-cooked fava beans served mashed with olive oil, cumin, feta cheese, and bread.",
+    "traditionalClothes": "Gallabiya & Tarha", "clothesHint": "Long cotton robes for men and flowing headscarf shawls for women.",
+    "popularSport": "Football", "sportHint": "Founding member of the Confederation of African Football (CAF)."
+  },
+  {
+    "id": "SR", "name": "Suriname", "continent": "South America", "capital": "Paramaribo", "flagAssetName": "flag_sr", "mapAssetName": "map_sr",
+    "nationalFood": "Roti & Pom", "foodHint": "Curried chicken and potatoes wrapped in flatbread, and grated taro root chicken bake.",
+    "traditionalClothes": "Koto Misi", "clothesHint": "Traditional Afro-Surinamese multi-layered dress with a folded head tie (angisa).",
+    "popularSport": "Football", "sportHint": "Produces world-class Dutch-Surinamese international football stars."
+  },
+  {
+    "id": "SE", "name": "Sweden", "continent": "Europe", "capital": "Stockholm", "flagAssetName": "flag_se", "mapAssetName": "map_se",
+    "nationalFood": "Swedish Meatballs & Lingonberries", "foodHint": "Pork and beef meatballs served with creamy brown gravy, mashed potatoes, and tart berries.",
+    "traditionalClothes": "Sverigedräkten", "clothesHint": "National folk costume featuring blue and yellow embroidered aprons and linen blouses.",
+    "popularSport": "Ice Hockey & Football", "sportHint": "Famed for Winter Olympic ice hockey success and world-class tennis/footballers."
+  },
+  {
+    "id": "CH", "name": "Switzerland", "continent": "Europe", "capital": "Bern", "flagAssetName": "flag_ch", "mapAssetName": "map_ch",
+    "nationalFood": "Fondue & Raclette", "foodHint": "Melting pots of warm artisanal Swiss cheese served with cubed bread and potatoes.",
+    "traditionalClothes": "Sennentracht", "clothesHint": "Embroidered Alpine wool vests, leather trousers, and braided floral headbands.",
+    "popularSport": "Alpine Skiing & Tennis", "sportHint": "Home of legendary tennis icon Roger Federer and elite Alpine winter sports."
+  },
+  {
+    "id": "SY", "name": "Syria", "continent": "Asia", "capital": "Damascus", "flagAssetName": "flag_sy", "mapAssetName": "map_sy",
+    "nationalFood": "Kibbeh & Fattoush", "foodHint": "Bulgur wheat meat croquettes and toasted pita bread salad tossed with sumac and pomegranate.",
+    "traditionalClothes": "Sherwal & Abaya", "clothesHint": "Traditional pleated baggy trousers paired with embroidered outerwear.",
+    "popularSport": "Football", "sportHint": "Passionate football followers across regional West Asian competitions."
+  },
+  {
+    "id": "TW", "name": "Taiwan", "continent": "Asia", "capital": "Taipei", "flagAssetName": "flag_tw", "mapAssetName": "map_tw",
+    "nationalFood": "Beef Noodle Soup & Bubble Tea", "foodHint": "Tender braised beef shank served in rich bone broth noodles with sweet milky tea pearls.",
+    "traditionalClothes": "Tang Suit & Indigenous Atayal Weaving", "clothesHint": "Traditional mandarin collar jackets and exquisite indigenous red-and-white woven garments.",
+    "popularSport": "Baseball", "sportHint": "A powerhouse in Little League and professional international baseball."
+  },
+  {
+    "id": "TJ", "name": "Tajikistan", "continent": "Asia", "capital": "Dushanbe", "flagAssetName": "flag_tj", "mapAssetName": "map_tj",
+    "nationalFood": "Oshi Palov", "foodHint": "Traditional layered rice pilaf cooked with meat, yellow carrots, and chickpeas in cast iron cauldrons.",
+    "traditionalClothes": "Chapan & Tubeteika", "clothesHint": "Quilted coats paired with embroidered traditional skullcap hats.",
+    "popularSport": "Freestyle Wrestling & Judo", "sportHint": "Olympic combat wrestling and martial arts yield immense national celebration."
+  },
+  {
+    "id": "TZ", "name": "Tanzania", "continent": "Africa", "capital": "Dodoma", "flagAssetName": "flag_tz", "mapAssetName": "map_tz",
+    "nationalFood": "Ugali & Zanzibar Pilao", "foodHint": "Stiff maize porridge served with spiced Swahili rice cooked with cloves, cardamom, and meat.",
+    "traditionalClothes": "Kanga & Kitenge", "clothesHint": "Colorful printed cotton fabric wraps featuring Swahili proverbs and bold patterns.",
+    "popularSport": "Football", "sportHint": "Famous for the Mount Kilimanjaro backdrop and passionate regional football leagues."
+  },
+  {
+    "id": "TH", "name": "Thailand", "continent": "Asia", "capital": "Bangkok", "flagAssetName": "flag_th", "mapAssetName": "map_th",
+    "nationalFood": "Pad Thai & Tom Yum Goong", "foodHint": "Stir-fried rice noodles with tamarind, peanuts, and spicy hot-and-sour prawn soup.",
+    "traditionalClothes": "Chut Thai", "clothesHint": "Traditional silk garments wrapped around the body with intricate gold sashes.",
+    "popularSport": "Muay Thai (Kickboxing)", "sportHint": "The national martial art of Thailand, celebrated worldwide as 'The Art of Eight Limbs'."
+  },
+  {
+    "id": "TL", "name": "Timor-Leste", "continent": "Asia", "capital": "Dili", "flagAssetName": "flag_tl", "mapAssetName": "map_tl",
+    "nationalFood": "Ikan Sabu", "foodHint": "Smoked reef fish cooked with tamarind, chili, and local garden vegetables.",
+    "traditionalClothes": "Tais", "clothesHint": "Traditional handwoven cotton textile draped as a ceremonial scarf or wrap.",
+    "popularSport": "Football", "sportHint": "Passionate national football federation competing across Southeast Asian cups."
+  },
+  {
+    "id": "TG", "name": "Togo", "continent": "Africa", "capital": "Lomé", "flagAssetName": "flag_tg", "mapAssetName": "map_tg",
+    "nationalFood": "Fufu and Akume", "foodHint": "Pounded yam dough or fermented corn paste served with rich palm nut or peanut soup.",
+    "traditionalClothes": "Pagne Togs", "clothesHint": "Vibrant traditional West African wax-print garments worn during festivals.",
+    "popularSport": "Football", "sportHint": "The Goshawks national team has qualified for FIFA World Cup tournaments."
+  },
+  {
+    "id": "TO", "name": "Tonga", "continent": "Oceania", "capital": "Nukuʻalofa", "flagAssetName": "flag_to", "mapAssetName": "map_to",
+    "nationalFood": "Lu Sipi", "foodHint": "Mutton and diced onions wrapped in tender taro leaves, soaked in rich coconut cream.",
+    "traditionalClothes": "Tupenu & Kofu", "clothesHint": "A wrap-around skirt worn by men and women, tied with a woven ta'ovala mat.",
+    "popularSport": "Rugby Union", "sportHint": "The 'Ikale Tahi (Sea Eagles) rugby team is renowned for immense physical prowess."
+  },
+  {
+    "id": "TT", "name": "Trinidad and Tobago", "continent": "North America", "capital": "Port of Spain", "flagAssetName": "flag_tt", "mapAssetName": "map_tt",
+    "nationalFood": "Pelau & Doubles", "foodHint": "One-pot caramelized chicken and rice dish, and curried chickpea fry-bread sandwiches.",
+    "traditionalClothes": "Steelpan Carnival Costume", "clothesHint": "Extravagant feathered costumes celebrating the birthplace of the steelpan instrument.",
+    "popularSport": "Cricket & Track", "sportHint": "Birthplace of world-class cricketers and Olympic sprint champions."
+  },
+  {
+    "id": "TN", "name": "Tunisia", "continent": "Africa", "capital": "Tunis", "flagAssetName": "flag_tn", "mapAssetName": "map_tn",
+    "nationalFood": "Couscous with Fish", "foodHint": "Semolina wheat granules served with spiced Mediterranean fish, pumpkin, and chickpeas.",
+    "traditionalClothes": "Chechia & Jebba", "clothesHint": "Traditional red wool felt cap paired with an embroidered linen tunic for men.",
+    "popularSport": "Football", "sportHint": "The Carthage Eagles team is a perennial powerhouse in African football."
+  },
+  {
+    "id": "TR", "name": "Turkey", "continent": "Asia", "capital": "Ankara", "flagAssetName": "flag_tr", "mapAssetName": "map_tr",
+    "nationalFood": "Lahmacun & Döner Kebab", "foodHint": "Thin crispy flatbread topped with spiced minced lamb, herbs, and vertical spit-roasted meat.",
+    "traditionalClothes": "Caftan & Shalwar", "clothesHint": "Ornate Ottoman-era silk robes and traditional baggy trousers.",
+    "popularSport": "Football & Oil Wrestling", "sportHint": "Fierce football leagues and traditional Kirkpinar oil wrestling."
+  },
+  {
+    "id": "TM", "name": "Turkmenistan", "continent": "Asia", "capital": "Ashgabat", "flagAssetName": "flag_tm", "mapAssetName": "map_tm",
+    "nationalFood": "Palow", "foodHint": "Golden rice pilaf cooked with lamb chunks, yellow carrots, and cotton seed oil in heavy cauldrons.",
+    "traditionalClothes": "Don & Telpek", "clothesHint": "Striped silk or velvet robe paired with fluffy voluminous sheepskin hats for men.",
+    "popularSport": "Football & Equestrianism", "sportHint": "Famed for legendary Akhal-Teke golden horses and equestrian racing."
+  },
+  {
+    "id": "TV", "name": "Tuvalu", "continent": "Oceania", "capital": "Funafuti", "flagAssetName": "flag_tv", "mapAssetName": "map_tv",
+    "nationalFood": "Pulaka & Coconut Fish", "foodHint": "Starchy swamp taro root grown in pits, served with fresh lagoon fish in coconut cream.",
+    "traditionalClothes": "Lavalava", "clothesHint": "Traditional Polynesian woven wraps worn across island atolls.",
+    "popularSport": "Football & Volleyball", "sportHint": "Island nation participating in Pacific Games and soccer tournaments."
+  },
+  {
+    "id": "UG", "name": "Uganda", "continent": "Africa", "capital": "Kampala", "flagAssetName": "flag_ug", "mapAssetName": "map_ug",
+    "nationalFood": "Rolex & Luwombo", "foodHint": "Eggs and vegetables rolled inside a warm chapati, and steamed plantain/meat stew in banana leaves.",
+    "traditionalClothes": "Gomesi", "clothesHint": "An iconic floor-length colorful dress featuring a square neckline and puffed sleeves.",
+    "popularSport": "Long-Distance Running & Football", "sportHint": "Produces world champion Olympic marathon and steeplechase athletes."
+  },
+  {
+    "id": "UA", "name": "Ukraine", "continent": "Europe", "capital": "Kyiv", "flagAssetName": "flag_ua", "mapAssetName": "map_ua",
+    "nationalFood": "Borscht & Varenyky", "foodHint": "Beetroot and cabbage soup served with garlic pampushky, and filled potato dumplings.",
+    "traditionalClothes": "Vyshyvanka", "clothesHint": "Traditional white linen shirt beautifully embroidered with regional red and black floral patterns.",
+    "popularSport": "Football & Boxing", "sportHint": "Produced legendary heavyweight boxing champions and elite football teams."
+  },
+  {
+    "id": "AE", "name": "United Arab Emirates", "continent": "Asia", "capital": "Abu Dhabi", "flagAssetName": "flag_ae", "mapAssetName": "map_ae",
+    "nationalFood": "Al Harees & Machboos", "foodHint": "Slow-cooked wheat and meat porridge beaten smooth, and spiced rice with lamb or chicken.",
+    "traditionalClothes": "Kandura & Abaya", "clothesHint": "Crisp white kandura robes for men and elegant black abayas for women.",
+    "popularSport": "Camel Racing & Falconry", "sportHint": "Traditional Arabian heritage sports alongside modern Formula 1 and golf."
+  },
+  {
+    "id": "GB", "name": "United Kingdom", "continent": "Europe", "capital": "London", "flagAssetName": "flag_gb", "mapAssetName": "map_gb",
+    "nationalFood": "Roast Beef and Yorkshire Pudding", "foodHint": "Tender roasted beef served with crispy baked batter puddings, gravy, and roasted vegetables.",
+    "traditionalClothes": "Beefeater Yeoman Warder Uniform", "clothesHint": "Distinctive Tudor-style scarlet and blue royal palace guard uniforms.",
+    "popularSport": "Football, Cricket & Rugby", "sportHint": "The birthplace of modern global sports including association football and cricket."
+  },
+  {
+    "id": "US", "name": "United States", "continent": "North America", "capital": "Washington, D.C.", "flagAssetName": "flag_us", "mapAssetName": "map_us",
+    "nationalFood": "Hamburger & Apple Pie", "foodHint": "Grilled beef patties in sesame buns with cheese, and sweet spiced baked apple pastry.",
+    "traditionalClothes": "Cowboy Western Attire", "clothesHint": "Leather boots, denim jeans, pearl-snap shirts, and felt Stetson cowboy hats.",
+    "popularSport": "American Football, Basketball & Baseball", "sportHint": "Massive global leagues like the NFL, NBA, and MLB dominating world sports."
+  },
+  {
+    "id": "UY", "name": "Uruguay", "continent": "South America", "capital": "Montevideo", "flagAssetName": "flag_uy", "mapAssetName": "map_uy",
+    "nationalFood": "Chivito", "foodHint": "An extravagant steak sandwich loaded with sliced beef, ham, cheese, bacon, egg, and mayonnaise.",
+    "traditionalClothes": "Gaucho Attire", "clothesHint": "Traditional South American horseman clothing featuring ponchos and wide trousers.",
+    "popularSport": "Football", "sportHint": "Two-time FIFA World Cup champions with legendary historic football triumphs."
+  },
+  {
+    "id": "UZ", "name": "Uzbekistan", "continent": "Asia", "capital": "Tashkent", "flagAssetName": "flag_uz", "mapAssetName": "map_uz",
+    "nationalFood": "Osh (Plov)", "foodHint": "National celebratory rice pilaf cooked with lamb, yellow carrots, onions, and garlic.",
+    "traditionalClothes": "Chapan & Tubeteika", "clothesHint": "Colorful ikat-patterned silk coats paired with embroidered square skullcaps.",
+    "popularSport": "Freestyle Wrestling & Boxing", "sportHint": "Consistently earns top Olympic medals in amateur boxing and combat sports."
+  },
+  {
+    "id": "VU", "name": "Vanuatu", "continent": "Oceania", "capital": "Port Vila", "flagAssetName": "flag_vu", "mapAssetName": "map_vu",
+    "nationalFood": "Laplap", "foodHint": "Grated yam or banana dough mixed with coconut cream and pork, baked in an earth oven.",
+    "traditionalClothes": "Nambas & Island Wraps", "clothesHint": "Traditional woven pandanus skirts and ceremonial shell body ornaments.",
+    "popularSport": "Football & Cricket", "sportHint": "Vanuatu is famous for land-diving (Naghol), the ancient precursor to bungee jumping."
+  },
+  {
+    "id": "VA", "name": "Vatican City", "continent": "Europe", "capital": "Vatican City", "flagAssetName": "flag_va", "mapAssetName": "map_va",
+    "nationalFood": "Fettuccine Alfredo", "foodHint": "Rich egg pasta noodles tossed generously with fresh butter and aged Parmigiano-Reggiano cheese.",
+    "traditionalClothes": "Swiss Guard Uniform", "clothesHint": "Renaissance-style blue, red, and yellow striped woolen uniforms designed by Michelangelo.",
+    "popularSport": "Cleric Football Cup (Clericus Cup)", "sportHint": "The official Vatican Cleric football tournament played across Roman fields."
+  },
+  {
+    "id": "VE", "name": "Venezuela", "continent": "South America", "capital": "Caracas", "flagAssetName": "flag_ve", "mapAssetName": "map_ve",
+    "nationalFood": "Pabellón Criollo", "foodHint": "Shredded beef, black beans, white rice, and sweet fried plantains (tajadas).",
+    "traditionalClothes": "Liqui Liqui", "clothesHint": "A traditional two-piece collarless suit worn by men during folk joropo dances.",
+    "popularSport": "Baseball", "sportHint": "Baseball is a passionate national obsession, producing elite MLB superstars."
+  },
+  {
+    "id": "VN", "name": "Vietnam", "continent": "Asia", "capital": "Hanoi", "flagAssetName": "flag_vn", "mapAssetName": "map_vn",
+    "nationalFood": "Pho & Banh Mi", "foodHint": "Aromatic beef noodle soup with star anise and herbs, and crispy baguette sandwiches with meat.",
+    "traditionalClothes": "Áo Dài & Nón Lá", "clothesHint": "Form-fitting split silk tunic worn over trousers, paired with conical palm leaf hats.",
+    "popularSport": "Football & Sepak Takraw", "sportHint": "Immensely passionate football culture across Southeast Asian competitions."
+  },
+  {
+    "id": "GB-WLS", "name": "Wales", "continent": "Europe", "capital": "Cardiff", "flagAssetName": "flag_gb_wls", "mapAssetName": "map_gb_wls",
+    "nationalFood": "Cawl & Welsh Rarebit", "foodHint": "Hearty lamb and vegetable broth, and rich savory melted cheese sauce on toasted bread.",
+    "traditionalClothes": "Welsh National Costume", "clothesHint": "Traditional red woolen bedgowns, striped flannel petticoats, and tall black beaver hats.",
+    "popularSport": "Rugby Union & Football", "sportHint": "Rugby Union is a passionate national religion with legendary stadium choirs."
+  },
+  {
+    "id": "YE", "name": "Yemen", "continent": "Asia", "capital": "Sana'a", "flagAssetName": "flag_ye", "mapAssetName": "map_ye",
+    "nationalFood": "Mandi & Saltah", "foodHint": "Tender meat and rice cooked in a pit oven, and bubbling meat stew served with fenugreek foam.",
+    "traditionalClothes": "Thobe & Jambiya", "clothesHint": "Traditional dagger (jambiya) worn in an ornate belt alongside white tunics.",
+    "popularSport": "Football", "sportHint": "Passionate national football fans following regional west Asian tournaments."
+  },
+  {
+    "id": "ZM", "name": "Zambia", "continent": "Africa", "capital": "Lusaka", "flagAssetName": "flag_zm", "mapAssetName": "map_zm",
+    "nationalFood": "Nshima & Ndiwo", "foodHint": "Thick maize meal porridge served with protein relishes like bream fish or pumpkin leaves.",
+    "traditionalClothes": "Chitenge", "clothesHint": "Colorful printed cotton fabric wraps worn as skirts and dresses.",
+    "popularSport": "Football", "sportHint": "The Chipolopolo (Copper Bullets) won the Africa Cup of Nations in 2012."
+  },
+  {
+    "id": "ZW", "name": "Zimbabwe", "continent": "Africa", "capital": "Harare", "flagAssetName": "flag_zw", "mapAssetName": "map_zw",
+    "nationalFood": "Sadza & Nyama", "foodHint": "Cooked maize meal porridge served with beef, chicken, or peanut butter greens.",
+    "traditionalClothes": "Zambia/Zimbabwe Cotton Attire", "clothesHint": "Handcrafted garments featuring traditional African textile prints.",
+    "popularSport": "Cricket & Football", "sportHint": "Renowned for historic international test cricket achievements."
+  }
+]

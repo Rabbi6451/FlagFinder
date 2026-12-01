@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Map Silhouette of India (Subcontinent diamond shape with southern tip) -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M80,20 C110,20 145,45 165,65 C145,95 125,130 100,180 C75,130 50,90 40,65 C55,40 65,20 80,20 Z" />
+</vector>

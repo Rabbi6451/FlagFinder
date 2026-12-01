@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Football / Soccer Ball -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M100,20 C144,20 180,56 180,100 C180,144 144,180 100,180 C56,180 20,144 20,100 C20,56 56,20 100,20 Z" />
+    <path
+        android:fillColor="#263238"
+        android:pathData="M100,70 L125,88 L115,117 L85,117 L75,88 Z M50,55 L75,88 L50,110 Z M150,55 L125,88 L150,110 Z M100,180 L115,145 L85,145 Z" />
+</vector>

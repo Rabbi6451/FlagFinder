@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="140dp"
+    android:viewportWidth="1000"
+    android:viewportHeight="700">
+    <!-- Green background -->
+    <path
+        android:fillColor="#009C3B"
+        android:pathData="M0,0h1000v700h-1000z" />
+    <!-- Yellow rhombus -->
+    <path
+        android:fillColor="#FFDF00"
+        android:pathData="M500,85 L915,350 L500,615 L85,350 Z" />
+    <!-- Blue circle -->
+    <path
+        android:fillColor="#002776"
+        android:pathData="M500,350m-175,0a175,175 0 1,0 350,0a175,175 0 1,0 -350,0" />
+    <!-- White arch -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M335,370 C400,310 600,310 665,370 C665,370 655,390 655,390 C590,335 410,335 345,390 Z" />
+</vector>

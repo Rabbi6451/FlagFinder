@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Sushi Bowl & Salmon Roll -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M30,120 C30,170 170,170 170,120 Z" />
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M50,110 C50,90 150,90 150,110 C150,130 50,130 50,110 Z" />
+    <path
+        android:fillColor="#FF7043"
+        android:pathData="M80,105 C80,95 120,95 120,105 C120,115 80,115 80,105 Z" />
+</vector>

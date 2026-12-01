@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Cricket Bat & Ball -->
+    <path
+        android:fillColor="#A1887F"
+        android:pathData="M60,160 L140,50 L160,65 L80,175 Z" />
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M130,150 C145,150 155,160 155,175 C155,190 145,200 130,200 C115,200 105,190 105,175 C105,160 115,150 130,150 Z" />
+</vector>

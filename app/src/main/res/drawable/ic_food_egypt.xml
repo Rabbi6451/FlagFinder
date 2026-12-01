@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Koshary Bowl -->
+    <path
+        android:fillColor="#D84315"
+        android:pathData="M35,100 C35,165 165,165 165,100 Z" />
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M55,95 C75,80 125,80 145,95 C125,110 75,110 55,95 Z" />
+</vector>

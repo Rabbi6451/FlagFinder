@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="133dp"
+    android:viewportWidth="900"
+    android:viewportHeight="600">
+    <!-- Blue Field -->
+    <path android:fillColor="#012169" android:pathData="M0,0h900v600h-900z" />
+    <!-- White Saltire -->
+    <path android:fillColor="#FFFFFF" android:pathData="M0,0L900,600M900,0L0,600" android:strokeWidth="100" />
+    <!-- Red Saltire -->
+    <path android:strokeColor="#C8102E" android:pathData="M0,0L900,600M900,0L0,600" android:strokeWidth="50" />
+    <!-- White Cross -->
+    <path android:fillColor="#FFFFFF" android:pathData="M350,0h200v600h-200z M0,200h900v200h-900z" />
+    <!-- Red Cross -->
+    <path android:fillColor="#C8102E" android:pathData="M380,0h140v600h-140z M0,230h900v140h-900z" />
+</vector>

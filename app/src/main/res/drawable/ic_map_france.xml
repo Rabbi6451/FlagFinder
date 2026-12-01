@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Map Silhouette of France ("L'Hexagone") -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M80,30 L140,40 L175,90 L145,160 L75,175 L35,115 Z" />
+</vector>

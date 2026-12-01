@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Carnival Feather Headdress & Dress -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M100,20 L120,60 L100,50 L80,60 Z M60,30 L90,65 Z M140,30 L110,65 Z" />
+    <path
+        android:fillColor="#FFEA00"
+        android:pathData="M70,80 L130,80 L150,170 L50,170 Z" />
+</vector>

@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Beret Hat & Striped Shirt -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M60,50 C60,30 140,30 140,50 C155,55 135,70 100,65 C65,70 45,55 60,50 Z" />
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M50,80 L150,80 L150,180 L50,180 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,100 L150,100 L150,115 L50,115 Z M50,135 L150,135 L150,150 L50,150 Z" />
+</vector>

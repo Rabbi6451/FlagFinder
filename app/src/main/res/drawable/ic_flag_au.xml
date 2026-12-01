@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="100dp"
+    android:viewportWidth="1200"
+    android:viewportHeight="600">
+    <path android:fillColor="#00008B" android:pathData="M0,0h1200v600h-1200z" />
+    <!-- Union Jack in Canton -->
+    <path android:fillColor="#FFFFFF" android:pathData="M0,0L600,300M600,0L0,300" android:strokeWidth="60" />
+    <path android:strokeColor="#CC0000" android:pathData="M0,0L600,300M600,0L0,300" android:strokeWidth="30" />
+    <path android:fillColor="#FFFFFF" android:pathData="M240,0h120v300h-120z M0,90h600v120h-600z" />
+    <path android:fillColor="#CC0000" android:pathData="M260,0h80v300h-80z M0,110h600v80h-600z" />
+    <!-- Commonwealth Star & Southern Cross -->
+    <path android:fillColor="#FFFFFF" android:pathData="M300,450l12,36h38l-30,22l12,36l-32,-22l-32,22l12,-36l-30,-22h38z M900,150l8,24h25l-20,15l8,24l-21,-15l-21,15l8,-24l-20,-15h25z M900,450l8,24h25l-20,15l8,24l-21,-15l-21,15l8,-24l-20,-15h25z M1050,280l8,24h25l-20,15l8,24l-21,-15l-21,15l8,-24l-20,-15h25z M750,280l8,24h25l-20,15l8,24l-21,-15l-21,15l8,-24l-20,-15h25z" />
+</vector>

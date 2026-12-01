@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Curry Bowl & Naan -->
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M40,110 C40,170 160,170 160,110 Z" />
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M110,50 C140,40 180,70 160,100 C140,90 120,70 110,50 Z" />
+</vector>

@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="126dp"
+    android:viewportWidth="900"
+    android:viewportHeight="570">
+    <path android:fillColor="#74ACDF" android:pathData="M0,0h900v190h-900z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M0,190h900v190h-900z" />
+    <path android:fillColor="#74ACDF" android:pathData="M0,380h900v190h-900z" />
+    <!-- Sun of May -->
+    <path android:fillColor="#F6B40E" android:pathData="M450,285m-45,0a45,45 0 1,0 90,0a45,45 0 1,0 -90,0" />
+</vector>

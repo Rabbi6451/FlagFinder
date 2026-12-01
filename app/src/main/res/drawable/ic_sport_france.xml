@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Rugby Ball & Bicycle Wheel -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M40,100 C40,40 160,40 160,100 C160,160 40,160 40,100 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,95 L130,95 L130,105 L70,105 Z M90,85 L90,115 Z M110,85 L110,115 Z" />
+</vector>

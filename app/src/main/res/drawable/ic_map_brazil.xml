@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Map Silhouette of Brazil (South America large landmass shape) -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M40,25 C100,20 160,40 185,70 C190,100 170,130 140,155 C120,185 85,190 70,150 C50,120 45,80 40,25 Z" />
+</vector>

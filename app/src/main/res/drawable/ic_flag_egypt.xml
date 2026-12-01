@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="133dp"
+    android:viewportWidth="900"
+    android:viewportHeight="600">
+    <!-- Red Stripe -->
+    <path
+        android:fillColor="#CE1126"
+        android:pathData="M0,0h900v200h-900z" />
+    <!-- White Stripe -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M0,200h900v200h-900z" />
+    <!-- Black Stripe -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M0,400h900v200h-900z" />
+    <!-- Golden Eagle Emblem -->
+    <path
+        android:fillColor="#C09300"
+        android:pathData="M420,250 L480,250 L490,320 L450,350 L410,320 Z" />
+</vector>

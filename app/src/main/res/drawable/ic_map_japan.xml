@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Map Silhouette of Japan (Archipelago shape) -->
+    <!-- Hokkaido -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M130,20 C150,15 170,30 160,50 C145,55 125,45 120,35 Z" />
+    <!-- Honshu -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M115,55 C145,75 140,110 110,135 C95,145 75,130 90,110 C105,95 100,75 115,55 Z" />
+    <!-- Shikoku -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M75,135 C90,130 95,145 80,150 C70,148 65,140 75,135 Z" />
+    <!-- Kyushu -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M55,145 C70,140 75,170 50,180 C40,165 45,150 55,145 Z" />
+</vector>

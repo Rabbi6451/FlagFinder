@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="133dp"
+    android:viewportWidth="900"
+    android:viewportHeight="600">
+    <!-- Stripes -->
+    <path android:fillColor="#B22234" android:pathData="M0,0h900v600h-900z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M0,46h900v46h-900z M0,138h900v46h-900z M0,230h900v46h-900z M0,323h900v46h-900z M0,415h900v46h-900z M0,507h900v46h-900z" />
+    <!-- Blue Canton -->
+    <path android:fillColor="#3C3B6E" android:pathData="M0,0h360v323h-360z" />
+    <!-- White Canton Stars representation -->
+    <path android:fillColor="#FFFFFF" android:pathData="M60,40l5,15h15l-12,9l5,15l-13,-9l-13,9l5,-15l-12,-9h15z M180,40l5,15h15l-12,9l5,15l-13,-9l-13,9l5,-15l-12,-9h15z M300,40l5,15h15l-12,9l5,15l-13,-9l-13,9l5,-15l-12,-9h15z M120,100l5,15h15l-12,9l5,15l-13,-9l-13,9l5,-15l-12,-9h15z M240,100l5,15h15l-12,9l5,15l-13,-9l-13,9l5,-15l-12,-9h15z M60,160l5,15h15l-12,9l5,15l-13,-9l-13,9l5,-15l-12,-9h15z M180,160l5,15h15l-12,9l5,15l-13,-9l-13,9l5,-15l-12,-9h15z M300,160l5,15h15l-12,9l5,15l-13,-9l-13,9l5,-15l-12,-9h15z M120,220l5,15h15l-12,9l5,15l-13,-9l-13,9l5,-15l-12,-9h15z M240,220l5,15h15l-12,9l5,15l-13,-9l-13,9l5,-15l-12,-9h15z" />
+</vector>

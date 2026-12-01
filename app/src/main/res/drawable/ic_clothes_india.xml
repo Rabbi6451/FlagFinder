@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Saree Drape -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M70,40 L130,40 L160,180 L40,180 Z" />
+    <path
+        android:fillColor="#AA00FF"
+        android:pathData="M60,40 L140,140 L120,160 L40,60 Z" />
+</vector>

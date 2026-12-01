@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Kimono Robe -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M60,40 L140,40 L180,80 L150,100 L140,80 L140,180 L60,180 L60,80 L50,100 L20,80 Z" />
+    <!-- Obi Belt -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M60,95 L140,95 L140,125 L60,125 Z" />
+</vector>

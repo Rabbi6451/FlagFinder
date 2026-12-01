@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Sumo Ring (Dohyo) & Belt Icon -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M20,100 C20,150 180,150 180,100 C180,50 20,50 20,100 Z" />
+    <path
+        android:fillColor="#D7CCC8"
+        android:pathData="M40,100 C40,135 160,135 160,100 C160,65 40,65 40,100 Z" />
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M80,85 L120,85 L120,115 L80,115 Z" />
+</vector>

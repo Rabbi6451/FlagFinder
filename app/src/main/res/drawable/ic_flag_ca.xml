@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="100dp"
+    android:viewportWidth="1000"
+    android:viewportHeight="500">
+    <path android:fillColor="#FF0000" android:pathData="M0,0h250v500h-250z M750,0h250v500h-250z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M250,0h500v500h-500z" />
+    <!-- Red Maple Leaf -->
+    <path android:fillColor="#FF0000" android:pathData="M500,100 L530,220 L580,200 L560,250 L630,280 L560,320 L570,370 L520,340 L510,420 L490,420 L480,340 L430,370 L440,320 L370,280 L440,250 L420,200 L470,220 Z" />
+</vector>

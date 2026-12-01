@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Stew Pot (Feijoada) -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M40,90 C40,160 160,160 160,90 L160,70 L40,70 Z" />
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M30,60 L170,60 L160,75 L40,75 Z" />
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M85,35 L115,35 C115,45 85,45 85,35 Z" />
+</vector>

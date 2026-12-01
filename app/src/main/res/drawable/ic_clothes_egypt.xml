@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Traditional Galabeya Robe -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M70,30 L130,30 L170,70 L145,85 L135,70 L135,185 L65,185 L65,70 L55,85 L30,70 Z" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M85,30 L115,30 L100,75 Z" />
+</vector>

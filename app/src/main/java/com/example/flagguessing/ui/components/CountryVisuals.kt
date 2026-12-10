@@ -16,10 +16,13 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.Fill
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import coil.ImageLoader
 import coil.compose.AsyncImage
+import coil.decode.SvgDecoder
 import com.example.flagguessing.model.Country
 
 @Composable
@@ -33,12 +36,13 @@ fun CountryFlagImage(
             .background(MaterialTheme.colorScheme.surfaceVariant),
         contentAlignment = Alignment.Center
     ) {
-        val localResId = rememberDrawableResId(country.flagAssetName)
+        val cleanCode = country.id.lowercase().replace("-", "_")
+        val localResId = rememberDrawableResId("ic_flag_$cleanCode")
+            ?: rememberDrawableResId("flag_$cleanCode")
+            ?: rememberDrawableResId(country.flagAssetName)
             ?: rememberDrawableResId("ic_${country.flagAssetName}")
-            ?: rememberDrawableResId("ic_flag_${country.id.lowercase()}")
-            ?: rememberDrawableResId("flag_${country.id.lowercase()}")
 
-        val flagUrl = "https://flagcdn.com/w320/${country.id.lowercase().substringBefore("-")}.png"
+        val flagUrl = "https://flagcdn.com/w320/${country.id.lowercase()}.png"
 
         AsyncImage(
             model = localResId ?: flagUrl,
@@ -54,38 +58,58 @@ fun CountryMapImage(
     country: Country,
     modifier: Modifier = Modifier
 ) {
-    var hasError by remember(country) { mutableStateOf(false) }
-    val cleanId = getMappedMapCode(country.id)
-    val mapUrl = "https://raw.githubusercontent.com/djaiss/mapsicon/master/all/$cleanId/preview.png"
+    val context = LocalContext.current
+    var isPrimaryError by remember(country) { mutableStateOf(false) }
+    var isSecondaryError by remember(country) { mutableStateOf(false) }
+
+    val cleanId = country.id.lowercase()
+    val mapCode = cleanId.substringBefore("-")
+
+    val primaryMapUrl = "https://raw.githubusercontent.com/djaiss/mapsicon/master/all/$mapCode/vector.svg"
+    val secondaryMapUrl = "https://raw.githubusercontent.com/djaiss/mapsicon/master/all/$mapCode/preview.png"
+
+    val imageLoader = remember {
+        ImageLoader.Builder(context)
+            .components {
+                add(SvgDecoder.Factory())
+            }
+            .build()
+    }
 
     Box(
         modifier = modifier
             .clip(RoundedCornerShape(16.dp))
-            .background(MaterialTheme.colorScheme.surfaceVariant),
+            .background(Color.White),
         contentAlignment = Alignment.Center
     ) {
-        if (!hasError) {
-            AsyncImage(
-                model = mapUrl,
-                contentDescription = "${country.name} Map Outline",
-                modifier = Modifier.fillMaxSize(),
-                contentScale = ContentScale.Fit,
-                onError = { hasError = true }
-            )
-        } else {
-            ProceduralMapCanvas(country = country)
+        when {
+            !isPrimaryError -> {
+                AsyncImage(
+                    model = primaryMapUrl,
+                    imageLoader = imageLoader,
+                    contentDescription = "${country.name} Map Outline",
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .padding(12.dp),
+                    contentScale = ContentScale.Fit,
+                    onError = { isPrimaryError = true }
+                )
+            }
+            !isSecondaryError -> {
+                AsyncImage(
+                    model = secondaryMapUrl,
+                    contentDescription = "${country.name} Map Outline",
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .padding(12.dp),
+                    contentScale = ContentScale.Fit,
+                    onError = { isSecondaryError = true }
+                )
+            }
+            else -> {
+                ProceduralMapCanvas(country = country)
+            }
         }
-    }
-}
-
-private fun getMappedMapCode(id: String): String {
-    val lower = id.lowercase().substringBefore("-")
-    return when (lower) {
-        "xk" -> "rs"
-        "va" -> "it"
-        "ps" -> "il"
-        "gb-eng", "gb-sct", "gb-wls" -> "gb"
-        else -> lower
     }
 }
 

@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="900"
+    android:viewportHeight="600">
+    <path android:fillColor="#FFFFFF" android:pathData="M0,0h900v600h-900z" />
+    <path android:fillColor="#CE1126" android:pathData="M375,0h150v600h-150z M0,225h900v150h-900z" />
+    <!-- Ulster Star Badge & Crown Accent -->
+    <path android:fillColor="#FFFFFF" android:pathData="M450,220l12,36h38l-30,22l12,36l-32,-22l-32,22l12,-36l-30,-22h38z" />
+    <path android:fillColor="#CE1126" android:pathData="M440,290h20v20h-20z" />
+    <path android:fillColor="#FFD700" android:pathData="M435,270h30v10h-30z" />
+</vector>

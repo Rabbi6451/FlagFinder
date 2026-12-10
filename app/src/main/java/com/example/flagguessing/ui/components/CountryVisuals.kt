@@ -16,13 +16,10 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.Fill
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import coil.ImageLoader
 import coil.compose.AsyncImage
-import coil.decode.SvgDecoder
 import com.example.flagguessing.model.Country
 
 @Composable
@@ -37,6 +34,7 @@ fun CountryFlagImage(
         contentAlignment = Alignment.Center
     ) {
         val localResId = rememberDrawableResId(country.flagAssetName)
+            ?: rememberDrawableResId("ic_${country.flagAssetName}")
             ?: rememberDrawableResId("ic_flag_${country.id.lowercase()}")
             ?: rememberDrawableResId("flag_${country.id.lowercase()}")
 
@@ -56,36 +54,21 @@ fun CountryMapImage(
     country: Country,
     modifier: Modifier = Modifier
 ) {
-    val context = LocalContext.current
     var hasError by remember(country) { mutableStateOf(false) }
     val cleanId = getMappedMapCode(country.id)
-
-    // Worldle-style vector SVG map outline URL
-    val mapUrl = "https://raw.githubusercontent.com/djaiss/mapsicon/master/all/$cleanId/vector.svg"
-
-    // Custom ImageLoader with SvgDecoder for crisp Worldle-style vector rendering
-    val imageLoader = remember {
-        ImageLoader.Builder(context)
-            .components {
-                add(SvgDecoder.Factory())
-            }
-            .build()
-    }
+    val mapUrl = "https://raw.githubusercontent.com/djaiss/mapsicon/master/all/$cleanId/preview.png"
 
     Box(
         modifier = modifier
             .clip(RoundedCornerShape(16.dp))
-            .background(Color.White), // Worldle white background style
+            .background(MaterialTheme.colorScheme.surfaceVariant),
         contentAlignment = Alignment.Center
     ) {
         if (!hasError) {
             AsyncImage(
                 model = mapUrl,
-                imageLoader = imageLoader,
                 contentDescription = "${country.name} Map Outline",
-                modifier = Modifier
-                    .fillMaxSize()
-                    .padding(12.dp),
+                modifier = Modifier.fillMaxSize(),
                 contentScale = ContentScale.Fit,
                 onError = { hasError = true }
             )

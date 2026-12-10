@@ -16,6 +16,8 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.example.flagguessing.model.QuizCategory
 import com.example.flagguessing.ui.screens.HomeScreen
+import com.example.flagguessing.ui.screens.LearningScreen
+import com.example.flagguessing.ui.screens.MistakePracticeScreen
 import com.example.flagguessing.ui.screens.QuizScreen
 import com.example.flagguessing.ui.screens.ResultScreen
 import com.example.flagguessing.ui.theme.FlagGuessingTheme
@@ -53,8 +55,6 @@ fun FlagGuessingApp(viewModel: QuizViewModel) {
     ) {
         composable("home") {
             HomeScreen(
-                totalCoins = state.totalCoins,
-                hintCount = state.hint5050Count,
                 selectedCount = state.selectedQuestionCount,
                 highScores = highScores,
                 onSelectQuestionCount = { count ->
@@ -64,9 +64,30 @@ fun FlagGuessingApp(viewModel: QuizViewModel) {
                     viewModel.startQuiz(category)
                     navController.navigate("quiz/${category.id}")
                 },
-                onWatchAdForCoins = {
-                    viewModel.onWatchRewardedAdForBonusCoins()
+                onNavigateToMistakes = { category ->
+                    navController.navigate("mistake_practice/${category.id}")
+                },
+                onNavigateToLearning = {
+                    navController.navigate("learning")
                 }
+            )
+        }
+
+        composable("learning") {
+            LearningScreen(
+                onNavigateBack = { navController.popBackStack() }
+            )
+        }
+
+        composable(
+            route = "mistake_practice/{categoryId}",
+            arguments = listOf(navArgument("categoryId") { type = NavType.StringType })
+        ) { backStackEntry ->
+            val categoryId = backStackEntry.arguments?.getString("categoryId")
+            val category = categoryId?.let { QuizCategory.fromId(it) } ?: QuizCategory.FLAG_GUESS
+            MistakePracticeScreen(
+                category = category,
+                onNavigateBack = { navController.popBackStack() }
             )
         }
 

@@ -122,6 +122,7 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
             }
         } else {
             val newLives = currentState.lives - 1
+            preferencesRepository.recordMistake(currentQuestion.country.id, currentState.category.id)
             _uiState.update {
                 it.copy(
                     selectedOption = selectedAnswer,
@@ -140,6 +141,11 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
     private fun onTimerExpired() {
         val currentState = _uiState.value
         if (currentState.isAnswerRevealed || currentState.isQuizOver) return
+
+        val currentQuestion = currentState.currentQuestion
+        if (currentQuestion != null) {
+            preferencesRepository.recordMistake(currentQuestion.country.id, currentState.category.id)
+        }
 
         val newLives = currentState.lives - 1
         _uiState.update {

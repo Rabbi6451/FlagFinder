@@ -63,6 +63,46 @@ class UserPreferencesRepository(context: Context) {
         _hint5050Count.value = newCount
     }
 
+    // --- Mistake Tracking Methods ---
+
+    fun recordMistake(countryId: String, categoryId: String) {
+        val key = "mistake_${categoryId}_$countryId"
+        val currentCount = prefs.getInt(key, 0)
+        prefs.edit().putInt(key, currentCount + 1).apply()
+
+        val activeKey = "active_mistakes_$categoryId"
+        val set = prefs.getStringSet(activeKey, mutableSetOf())?.toMutableSet() ?: mutableSetOf()
+        set.add(countryId)
+        prefs.edit().putStringSet(activeKey, set).apply()
+
+        val recentKey = "recent_mistakes_$categoryId"
+        val recentList = prefs.getString(recentKey, "")?.split(",")?.filter { it.isNotBlank() }?.toMutableList() ?: mutableListOf()
+        recentList.remove(countryId)
+        recentList.add(0, countryId)
+        if (recentList.size > 20) recentList.removeAt(recentList.size - 1)
+        prefs.edit().putString(recentKey, recentList.joinToString(",")).apply()
+    }
+
+    fun getMistakeCount(countryId: String, categoryId: String): Int {
+        return prefs.getInt("mistake_${categoryId}_$countryId", 0)
+    }
+
+    fun getActiveMistakes(categoryId: String): Set<String> {
+        return prefs.getStringSet("active_mistakes_$categoryId", emptySet()) ?: emptySet()
+    }
+
+    fun getRecentMistakes(categoryId: String): List<String> {
+        val recentKey = "recent_mistakes_$categoryId"
+        return prefs.getString(recentKey, "")?.split(",")?.filter { it.isNotBlank() } ?: emptyList()
+    }
+
+    fun removeMistake(countryId: String, categoryId: String) {
+        val activeKey = "active_mistakes_$categoryId"
+        val set = prefs.getStringSet(activeKey, mutableSetOf())?.toMutableSet() ?: mutableSetOf()
+        set.remove(countryId)
+        prefs.edit().putStringSet(activeKey, set).apply()
+    }
+
     companion object {
         private const val KEY_TOTAL_COINS = "key_total_coins"
         private const val KEY_HINT_5050_COUNT = "key_hint_5050_count"
